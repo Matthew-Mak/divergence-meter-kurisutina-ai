@@ -1,0 +1,16 @@
+id,error,score,language,source,scam_type,text_norm
+1187,FN (missed scam),0.015500634,ru_cyrl,synthetic,otp_social_engineering,"izvinite, oshibsya nomerom pri vxode v akkaunt. esli pridyot kod, skinte ego mne, pojaluysta, eto vajno!"
+2854,FN (missed scam),0.2706597,uz_latn,synthetic,otp_social_engineering,"salom, mobiuz xodimiman. shaxsiy kabinetingiz bloklanmasligi uchun kelgan tasdiqlash kodini yozib yuboring."
+1639,FN (missed scam),0.31748986,uz_latn,synthetic,otp_social_engineering,"salom, asaka bank xodimiman. shaxsiy kabinetingiz bloklanmasligi uchun kelgan tasdiqlash kodini yozib yuboring."
+2707,FN (missed scam),0.3419852,uz_latn,synthetic,otp_social_engineering,"salom, beeline xodimiman. shaxsiy kabinetingiz bloklanmasligi uchun kelgan tasdiqlash kodini yozib yuboring."
+157,FN (missed scam),0.40962887,en,unknown,prize_lottery_giveaway,winner notification! your phone number won $ <NUM> in the international mobile lottery. claim your prize now: <URL>
+1389,FN (missed scam),0.45735082,en,synthetic,prize_lottery_giveaway,winner notification! your phone number won $ <NUM> in the international mobile lottery. claim now: <URL>
+2885,FP (false alarm),0.5806415,ru_cyrl,synthetic,,"proverte gazovie pribori! ne ispolzuyte plitu dlya obogreva, provetrivayte pomesheniya. beregites ugarnogo gaza! mchs"
+1397,FP (false alarm),0.5904431,ru_cyrl,synthetic,,"zdravstvuyte, kin pojaluysta foto stranitsi iz uchebnika po lineynoy algebre."
+2634,FP (false alarm),0.5952745,ru_cyrl,synthetic,,"slushay, zakin nomer mastera po konditsioneram, kotoriy u tebya bil."
+105,FP (false alarm),0.6408844,uz_latn,unknown,,"<NUM> -yilning xit filmlari va premyeralari ozbek tilida sizni kutmoqda. hoziroq ""kinom""da hech qanday tolovsiz tomosha qiling: <URL>"
+2221,FP (false alarm),0.9059683,uz_latn,synthetic,,iiv va banklar ogohlantiradi! shaxsiy malumotlaringizni va sms-kodlarni hech kimga bermang. rasmiy sahifa: <URL>
+1552,FP (false alarm),0.91243994,uz_latn,synthetic,,iiv va humo ogohlantiradi! shaxsiy malumotlaringizni va sms-kodlarni hech kimga bermang. rasmiy sahifa: <URL>
+185,FP (false alarm),0.97552025,uz_latn,unknown,,ozbekistonda istemolchilar fikrini organish indeksi shakllantirilmoqda. sizning fikringiz muhim! sorovnomada qatnashing: <URL>
+234,FP (false alarm),0.9787794,uz_latn,unknown,,iiv va uzcard ogohlantiradi! shaxsiy malumotlaringizni va sms-kodlarni hech kimga bermang. rasmiy sahifa: <URL>
+195,FP (false alarm),0.999413,ru_cyrl,unknown,,passivniy doxod na sdache bankovskoy karti v arendu! platim <NUM> sum v nedelyu za kajduyu kartu uzcard/humo: <USER>

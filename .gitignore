@@ -1,25 +1,45 @@
-# IDE
-.idea/
-*.iml
-.vscode/
-
-# Java / Maven
-target/
-
 # Secrets
 .env
 .env.*
 !.env.example
+*.token
+*.pem
+*.key
+credentials*
 
-# Personal data
+# Data with personal information
+# Raw messages (names, phone and card numbers) stay on the team's machines.
+# The public copy in data/v2 has text_norm only.
 data/raw/
+temp/
+*.xlsx
+~$*
+# Files below repeat text_raw; text-free copies are models/results/test_scores.csv
+# and experiments/results/cnn_test_errors.csv.
+models/data/
+models/results/test_predictions.csv
+models/results/test_result.csv
+models/results/*/test_predictions.csv
+prototypes/malika_scam_detector_v1/data/*.csv
+prototypes/malika_scam_detector_v1/results/**/test_predictions.csv
+prototypes/malika_scam_detector_v1/results/test_predictions.csv
+
+# Trained model files are committed on purpose: the demo loads them.
 
 # Python
-__pycache__/
-*.pyc
 .venv/
 venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.egg-info/
+.artifacts/
 
-# ОС
+# IDE / build / OS
+.idea/
+*.iml
+.vscode/
+target/
+*.log
 .DS_Store
 Thumbs.db

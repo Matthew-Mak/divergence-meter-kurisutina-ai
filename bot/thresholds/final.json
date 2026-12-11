@@ -1,0 +1,20 @@
+{
+  "model": "char_cnn",
+  "checkpoint_sha256": "d9a2f6e73353b242e972bb75e21cc7f9e330dcfc8d65bcb27e55306e7680fae0",
+  "scam_threshold": 0.5,
+  "suspicious_threshold": 0.35,
+  "rule": "suspicious = highest threshold < scam with validation recall >= 0.98",
+  "validation_rows": 450,
+  "validation_at_scam": {
+    "true_positives": 171,
+    "false_negatives": 9,
+    "false_positives": 12,
+    "true_negatives": 258
+  },
+  "validation_at_suspicious": {
+    "true_positives": 177,
+    "false_negatives": 3,
+    "false_positives": 16,
+    "true_negatives": 254
+  }
+}

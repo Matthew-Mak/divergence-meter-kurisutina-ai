@@ -1,0 +1,2 @@
+experiment,variant,model,selected_c,validation_f1,accuracy,precision,recall,f1,false_positives,false_negatives
+models,most frequent class (normal),majority_baseline,,0.0,0.6,0.0,0.0,0.0,0,180

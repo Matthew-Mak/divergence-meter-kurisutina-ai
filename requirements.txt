@@ -1,0 +1,6 @@
+# Everything: bot, models, experiments and tests. For the demo alone, bot/requirements.txt is enough.
+-r bot/requirements.txt
+tqdm>=4.67,<5
+matplotlib>=3.9,<4
+openpyxl>=3.1,<4
+python-docx>=1.2,<2
