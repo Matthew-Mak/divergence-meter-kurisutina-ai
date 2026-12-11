@@ -1,0 +1,451 @@
+id,text_norm,label,scam_type,source,language,template_id,group_id,group_size,weight,lookalikes_found,split
+1,"assalomu aleykum, bu nodir?",0,,unknown,uz_latn,T0001,g00000,1,1.0,0,validation
+5,"skuchno? ne problema! muzikalnie novinki, svejie anekdoti i chat znakomstv. zvonite na <NUM> i naslajdaytes. stoimost odnoy uslugi - <NUM> sumov v den. info: <PHONE> , <URL>",0,,unknown,ru_cyrl,T0005,g00004,1,1.0,0,validation
+26,muzika v vashem tarife! riitm jdyot: voydite po nomeru i kodu i slushayte bez doplat. skachat: <URL>,0,,unknown,ru_cyrl,T0026,g00025,1,1.0,0,validation
+27,"kapitalbank ilovasida visa virtual oching! otkazmalar, kommunal tolovlar va hamyonga qoshib kontaktsiz tolov. yuklab olish: <URL>",0,,unknown,uz_latn,T0027,g00026,1,1.0,0,validation
+29,kodni kiritish orqali siz bankga kredit qobiliyatingizni baholash maqsadida barcha kartalaringiz tarixini korishga rozilik berasiz. otp: <NUM> . uzcard,0,,unknown,uz_latn,T0029,g00027,1,1.0,0,validation
+37,"zavtra s <TIME> do <TIME> po vashemu tarifu den spisaniya ejemesyachnoy abon.plati. popolnite balans segodnya, chtobi svoevremenno poluchit trafik po tarifu. proverka balansa: <USSD> . pri nexvatke sredstv dlya oplati ejemesyachnoy abon.plati budet spisivatsya <NUM> sum v den s predostavleniem <NUM> min/sms i <NUM> mb. info o tarife: <USSD> , <URL>",0,,unknown,ru_cyrl,T0037,g00035,2,0.5,0,validation
+38,congratulations! you have been chosen for a free iphone <NUM> giveaway by tashkent city mall! confirm here: <URL>,1,prize_lottery_giveaway,unknown,en,T0038,g00036,1,1.0,0,validation
+41,ishete vdoxnovenie dlya kulinarnix eksperimentov? nash veb-servis predlagaet retsepti raznoobraznix blyud na lyuboy vkus! perexodite po ssilke <URL> i aktiviruyte podpisku. stoimost uslugi v den - <NUM> sumov. info: <PHONE> .,0,,unknown,ru_cyrl,T0041,g00039,1,1.0,0,validation
+43,gameland - mir igr! igrayte v interesnie igri onlayn. perexodite po ssilke <URL> i aktiviruyte podpisku. stoimost uslugi - <NUM> sumov v den. info: <PHONE>,0,,unknown,ru_cyrl,T0043,g00041,1,1.0,0,validation
+51,<#> uzumbank nikomu ne peredavayte kod! osteregaytes moshennikov. dlya obmena valyuti na summu <NUM> usd vvedite kod podtverjdeniya: <NUM> . <HASH>,0,,unknown,ru_latn,T0051,g00049,1,1.0,0,validation
+57,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <phone number> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+58,uvedomlenie mib (bpi): v otnoshenii vas vozbujdeno ispolnitelnoe proizvodstvo. skachayte postanovlenie: <URL>,1,malware_apk,unknown,ru_cyrl,T0058,g00056,1,1.0,0,validation
+68,raqamingizda barcha pullik obunalar ochirildi / na vashem nomere otklyucheny vse platnye podpiski,0,,unknown,mixed_uz_ru,T0068,g00066,1,1.0,0,validation
+76,<#>your confirmation code: <NUM> . <HASH>,0,,unknown,en,T0076,g00074,1,1.0,0,validation
+77,srochno prodam sony playstation <NUM> pro za <NUM> sum tak kak uletayu segodnya vecherom. otpravlyu cherez yandeks kurera posle predoplati <NUM> %.,1,fake_sale_or_rental,unknown,ru_cyrl,T0077,g00075,1,1.0,0,validation
+79,"arzon narxda iphone <NUM> pro ( <NUM> som), yangi upakovkada! dostavka bepul, faqat avval <NUM> som zaklad tashlaysiz.",1,fake_sale_or_rental,unknown,uz_latn,T0079,g00077,1,1.0,0,validation
+80,aliexprus: <NUM> - kod podtverjdeniya nomera,0,,unknown,ru_cyrl,T0080,g00078,1,1.0,0,validation
+84,"uvajaemiy grajdanin! etap podachi proyektov v ramkax <NUM> -go sezona protsessa ""initsiativniy byudjet"" <NUM> goda proydet s <DATE> po <DATE> . <URL>",0,,unknown,ru_latn,T0084,g00082,3,0.333333,0,validation
+86,"privet eto ya s novogo nomera! stariy telefon ukrali, skin pojaluysta <NUM> sum na etu kartu vecherom zaydu otdam nalichnimi.",0,,unknown,ru_cyrl,T0086,g00084,1,1.0,0,validation
+88,"tg ne rabotaet, che xotel?",0,,unknown,ru_cyrl,T0088,g00086,1,1.0,0,validation
+92,<#> yaponamama code: <NUM> - kod podtverjdeniya dlya avtorizacii dlya sayta v sisteme delever <HASH>,0,,unknown,ru_latn,T0092,g00090,1,1.0,0,validation
+96,"vash internet stal bistree! beeline obnovil set v tashkente, chtobi video, messendjeri i zvonki rabotali stabilnee daje v chasi pik. polzuytes mobilnim internetom s eshyo bolshim komfortom. spasibo, chto vi s nami! podrobnee: <URL>",0,,unknown,ru_cyrl,T0095,g00093,1,1.0,0,validation
+97,"zavtra po vashemu tarifu den spisaniya ejemesyachnoy abon.plati. popolnite balans segodnya, chtobi svoevremenno poluchit trafik po tarifu i izbejat nejelatelnix spisaniy. proverka balansa: <USSD> . pri nexvatke sredstv dlya oplati ejemesyachnoy abon.plati budet spisivatsya <NUM> sum v den s predostavleniem <NUM> min/sms/mb. info o tarife: <USSD> , <URL>",0,,unknown,ru_cyrl,T0096,g00035,2,0.5,0,validation
+98,"pomogite viigrat v konkurse krasoti! najmite ""golosovat"" za uchastnitsu nomer <NUM> po ssilke: <URL>",1,prize_lottery_giveaway,unknown,ru_cyrl,T0097,g00094,1,1.0,0,validation
+100,tolko <NUM> dney! internet-paket <NUM> gb na vsyo + <NUM> gb na youtube vsego za <NUM> sumov. kod: <USSD>,0,,unknown,ru_cyrl,T0099,g00096,3,0.333333,0,validation
+102,zaydi v telegramm! srochno!!,0,,unknown,ru_cyrl,T0101,g00098,1,1.0,0,validation
+108,real betis vs chelsi! segodnya final ligi konferentsiy uefa po futbolu. smotrite match bez dopolnitelnoy oplati v <TIME> na kanale zor tv v prilojenii kinom! smotret: <URL>,0,,unknown,ru_cyrl,T0107,g00104,1,1.0,0,validation
+109,"kndr - uzbekistan! smotrite segodnya match bez dopolnitelnoy oplati na telekanale ""sport uz"" v <TIME> na kinom! skachat: <URL>",0,,unknown,ru_cyrl,T0108,g00105,1,1.0,0,validation
+111,"koreya, yaponiya va kanadaga ishchi viza! oldindan tolov yoq, maosh <NUM> $ dan boshlanadi. boglanish: <PHONE>",1,job_scam,unknown,uz_latn,T0110,g00107,1,1.0,0,validation
+114,card <CARD> has been verified. you can now make purchases on google temporary hold,0,,unknown,en,T0112,g00109,1,1.0,0,validation
+115,"predprinimateli, vedite svoy biznes v karakalpakstane! zemlya bez lishnikh barerov, nalogovye lgoty i vygodnye energotarify. <URL>",0,,unknown,ru_latn,T0113,g00110,1,1.0,0,validation
+116,start rozigrisha v riitm! priz etoy nedeli: redmi note <NUM> pro. proslushayte <NUM> treka - i vi v igre. itogi: <DATE> . skachat: <URL>,0,,unknown,ru_cyrl,T0114,g00111,1,1.0,0,validation
+118,"<DATE> - mejdunarodniy den borbi s narkomaniey. skaji net, poka mojesh! <URL>",0,,unknown,ru_cyrl,T0116,g00113,1,1.0,0,validation
+120,"vypolnen vhod v vash akkaunt v <TIME> , <DATE> s ustroystva honor rea-nx9 taro v prilojenii payme. esli eto ne vi, obratites v koll centr <PHONE>",0,,unknown,ru_latn,T0118,g00115,2,0.5,0,validation
+127,vash zakaz # <NUM> podverjden v <TIME>,0,,unknown,ru_latn,T0124,g00121,1,1.0,0,validation
+128,"tarifingiz boyicha riitm qoshimcha tolovlarsiz taqdim etilgan. ilovani yuklab oling, royxatdan oting va sevimli treklaringizni cheklovlarsiz tinglang. yuklash: <URL>",0,,unknown,uz_latn,T0125,g00122,1,1.0,0,validation
+130,<DATE> y. byd - toshkent xalqaro marafoni bolib otadi. royxatdan otish: <URL>,0,,unknown,uz_latn,T0126,g00123,1,1.0,0,validation
+139,"jarimani <NUM> raqamiga sms yuborish orqali oson yol bilan, quyidagi formatda tekshiring: ""avtomobilingiz davlat raqami"" oraliq ""texpasport seriya va raqami"". misol: <CODE> <CODE> . har bir sms uchun xizmat narxi <NUM> som. info: ""mobile asbt"" mchj",0,,unknown,uz_latn,T0135,g00132,1,1.0,0,validation
+140,"leto i kanikuli uje zdes! naslajdaytes luchshimi multfilmami, igrami, knigami i muzikoy dlya detey! perexodite po ssilke <URL> i aktiviruyte podpisku. okrujite rebenka veselem i radostyu na vsyo leto! stoimost podpiski - <NUM> sumov v den. podrobnee: <PHONE> . oo ""speed network group",0,,unknown,ru_cyrl,T0136,g00133,1,1.0,0,validation
+141,"zdravstvuyte, eto texnicheskiy otdel humo. dlya perevipuska virtualnoy karti prodiktuyte <NUM> -znachniy kod iz sms.",1,otp_social_engineering,unknown,ru_cyrl,T0137,g00134,1,1.0,0,validation
+144,"ielts oldingiz, endi zamonaviy kasblarni bepul organib, daromadga chiqing: <URL>",0,,unknown,uz_latn,T0140,g00136,1,1.0,0,validation
+145,indiya - uzbekistan! segodnya <NUM> -tur kubka azii. smotrite igru na telekanale sport uz v <TIME> v prilojenii beeline tv bez rasxoda internet-trafika! <URL>,0,,unknown,ru_cyrl,T0141,g00137,1,1.0,0,validation
+147,srochno nujni dengi? oformite mikrozaym v tenge24 i poluchite do <NUM> mln sum bistro i udobno! <URL>,0,,unknown,unknown,T0143,g00139,1,1.0,0,validation
+152,"segodnya u vas est shans viigrat samsung galaxy a06, a takje internet-paketi <NUM> gb, zolotoy nomer i <NUM> -dnevnie perevodi bez komissii - do <NUM> i do <NUM> mln sumov. uchastvuyte v rozigrishax hambi fortuna i ne upustite vozmojnost poluchit odin iz prizov. podrobnee: <URL>",0,,unknown,ru_cyrl,T0148,g00144,1,1.0,0,validation
+156,"vash shans na iphone <NUM> pro! segodnya u vas est vozmojnost viigrat iphone <NUM> pro ili samsung a06! a takje drugie prizi: internet-paketi <NUM> gb, zolotoy nomer i <NUM> -dnevnie limiti na perevodi bez komissii do <NUM> mln sumov. ne propustite i uchastvuyte v dvux rozigrishax hambi fortuna! podrobnee: <URL>",0,,unknown,ru_cyrl,T0152,g00148,1,1.0,0,validation
+160,podarok ot payme! proydite korotkiy opros iz <NUM> voprosov i poluchite <NUM> sum na kartu mgnovenno: <URL>,0,,unknown,ru_cyrl,T0156,g00151,1,1.0,0,validation
+163,"""juma takliflari""! tolko v etu pyatnitsu: bezlimitniy internet na <NUM> dney za <NUM> sum - kod <USSD> <NUM> gb na <NUM> dney za <NUM> sum - kod <USSD> <NUM> gb/ <NUM> dnya s avtoprodleniem za <NUM> sum - kod <USSD> <NUM> gb/ <NUM> den s avtoprodleniem za <NUM> sum - kod <USSD> rouming-paket <NUM> gb/ <NUM> dney za <NUM> sum - kod <USSD> rouming-paket <NUM> gb/ <NUM> dney za <NUM> sum - kod <USSD> rouming-paket <NUM> gb/ <NUM> dney za <NUM> sum - kod <USSD> info: <URL>",0,,unknown,ru_cyrl,T0159,g00154,1,1.0,0,validation
+164,mvd preduprejdaet ne doveryayte vredonosnim apk i feykovim ssilkam v messendjerax. gosorgani ne pishut v messendjerax i ne prosyat lichnie dannie.,0,,unknown,ru_cyrl,T0160,g00155,1,1.0,0,validation
+167,samsung uzbekistan: galaxy a56 smartfonini bepul yutib olish imkoniyati! royxatdan otish: <URL>,0,,unknown,uz_latn,T0163,g00158,1,1.0,0,validation
+168,<#> nikomu ne peredavayte kod! osteregaytes moshennikov. kod podtverjdeniya: <NUM>,0,,unknown,ru_latn,T0164,g00159,1,1.0,0,validation
+172,srochno! vi viigrali v zakritom rozigrishe yandeks plyus - <NUM> sum na kartu! oplatite komissiyu <NUM> sum dlya vivoda.,1,prize_lottery_giveaway,unknown,ru_cyrl,T0168,g00163,2,0.5,0,validation
+176,"gosprogramma <NUM> : pobediteli konkursa ""molodoy predprinimatel"" poluchat lgotnye kredity do <NUM> mln sum i stajirovku za rubejom <URL> .",0,,unknown,unknown,T0172,g00167,1,1.0,0,validation
+178,"uvajaemiy grajdanin! etap podachi proyektov v ramkax <NUM> -go sezona protsessa ""initsiativniy byudjet"" <NUM> goda proydet s <NUM> po <DATE> . <URL>",0,,unknown,ru_latn,T0174,g00082,3,0.333333,0,validation
+180,"vypolnen vhod v vash akkaunt v <TIME> , <DATE> s ustroystva honor rea-nx9 taro v prilojenii payme. esli eto ne vi, obratites v koll centr <PHONE>",0,,unknown,ru_latn,T0118,g00115,2,0.5,0,validation
+186,"smm yordamchi kerak! instagram reels korib layk bosish va komment yozish, kuniga <NUM> som: <USER>",1,fake_government_payout_refund,unknown,uz_latn,T0180,g00174,1,1.0,0,validation
+187,ozbekistonda istemolchilar fikrini organish indeksi shakllantirilmoqda. sizning fikringiz muhim! sorovnomada qatnashing: <URL> / v uzbekistane formiruyetsya indeks potrebitelskix nastroyeniy. vashe cennoye mneniye dlya nas ochen vajno. uchastvuyte v oprose: <URL>,0,,unknown,mixed_uz_ru,T0181,g00175,1,1.0,0,validation
+205,"assalomu aleykum, bu sardor aka boladilarmi? kuryer edim, darvoza oldidaman.",0,,unknown,uz_latn,T0194,g00187,1,1.0,0,validation
+211,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+214,"zavtra s <TIME> do <TIME> po vashemu tarifu den spisaniya ejemesyachnoy abon.plati. popolnite balans segodnya, chtobi svoevremenno poluchit trafik po tarifu. proverka balansa: <USSD> . info: <URL>",0,,unknown,ru_cyrl,T0201,g00193,2,0.5,0,validation
+232,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+233,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+235,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+252,mib (majburiy ijro byurosi): sizning nomingizga <NUM> som qarzdorlik boyicha ijro ishi ochildi. kartalar bloklanishidan oldin tekshiring: <URL>,1,fines_debt_court,unknown,mixed_uz_ru,T0228,g00219,5,0.2,0,validation
+256,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+260,agrobank xizmati: kartangiz amal qilish muddati tugamoqda. bepul onlayn uzaytirish uchun royxatdan oting: <URL>,1,bank_phishing,unknown,uz_latn,T0235,g00226,4,0.25,0,validation
+264,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+269,"rabota v polshe i chexii na skladax amazon! viza za <NUM> dney, zarplata <NUM> evro. predoplata tolko za straxovku <NUM> sum: <PHONE>",1,job_scam,unknown,ru_cyrl,T0238,g00229,4,0.25,0,validation
+278,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+280,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+282,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+285,"zakaz <NUM> - <NUM> priekhal. i zhdyot vas v punkte vydachi g. tashkent, ul. beruniy, <NUM>",0,,unknown,ru_latn,T0242,g00233,2,0.5,0,validation
+294,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+297,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+300,assalomu alaykum! bekzod va malikaning nikoh toyiga taklifnoma! elektron taklifnomani yuklab oling: <URL>,1,malware_apk,unknown,uz_latn,T0247,g00237,2,0.5,0,validation
+302,"payme security: akkauntingizga boshqa qurilmadan (iphone <NUM> pro, samarqand) kirildi. agar bu siz bolmasangiz, himoyalang: <URL>",1,account_takeover_social,unknown,uz_latn,T0249,g00239,4,0.25,0,validation
+313,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+315,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+317,uyda otirib kuniga <NUM> som daromad! ozon va wildberries tovarlariga layk bosish va izoh yozish. murojaat: <USER>,1,job_scam,unknown,uz_cyrl,T0255,g00245,3,0.333333,0,validation
+332,mib (majburiy ijro byurosi): sizning nomingizga <NUM> som qarzdorlik boyicha ijro ishi ochildi. kartalar bloklanishidan oldin tekshiring: <URL>,1,fines_debt_court,unknown,mixed_uz_ru,T0228,g00219,5,0.2,0,validation
+336,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+339,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+347,agrobank xizmati: kartangiz amal qilish muddati tugamoqda. bepul onlayn uzaytirish uchun royxatdan oting: <URL>,1,bank_phishing,unknown,uz_latn,T0235,g00226,4,0.25,0,validation
+355,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+358,kapitalbank: vasha karta <CARD> priostanovlena. dlya razblokirovki proydite verifikaciyu: <URL>,1,bank_phishing,unknown,ru_latn,T0264,g00252,4,0.25,0,validation
+365,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+366,"zdravstvuyte, eto slujba bezopasnosti kapitalbank. s vashey karti pitayutsya oformit rassrochku na uzum. nazovite kod iz sms dlya blokirovki zayavki.",1,otp_social_engineering,unknown,ru_cyrl,T0267,g00254,1,1.0,0,validation
+368,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+384,"payme security: akkauntingizga boshqa qurilmadan (iphone <NUM> pro, samarqand) kirildi. agar bu siz bolmasangiz, himoyalang: <URL>",1,account_takeover_social,unknown,uz_latn,T0249,g00239,4,0.25,0,validation
+404,"payme security: akkauntingizga boshqa qurilmadan (iphone <NUM> pro, samarqand) kirildi. agar bu siz bolmasangiz, himoyalang: <URL>",1,account_takeover_social,unknown,uz_latn,T0249,g00239,4,0.25,0,validation
+410,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+412,havodan foydalaning! havas dokonlarida har kuni arzon narxlar va yangi mahsulotlar sizni kutmoqda.,0,,unknown,uz_latn,T0282,g00268,1,1.0,0,validation
+425,"kechirasiz, adashib sizning raqamingizni kiritib yuboribman, hozir <NUM> xonali sms kod boradi, iltimos yozib yuboring juda zarur edi!",1,otp_social_engineering,unknown,uz_latn,T0285,g00271,2,0.5,0,validation
+433,uzum market rasmiy: har bir xarid uchun <NUM> % keshbek beruvchi yangi ilova versiyasini yuklab oling: <URL>,1,malware_apk,unknown,uz_latn,T0287,g00272,4,0.25,0,validation
+439,srochno trebuyutsya menedjeri po vikupu tovarov na uzum i ozon! vozvrat sredstv + <NUM> % bonus kajdie <NUM> minut. pisat: <USER>,1,fake_government_payout_refund,unknown,ru_cyrl,T0290,g00274,2,0.5,0,validation
+443,agrobank xizmati: kartangiz amal qilish muddati tugamoqda. bepul onlayn uzaytirish uchun royxatdan oting: <URL>,1,bank_phishing,unknown,uz_latn,T0235,g00226,4,0.25,0,validation
+460,uzum market rasmiy: har bir xarid uchun <NUM> % keshbek beruvchi yangi ilova versiyasini yuklab oling: <URL>,1,malware_apk,unknown,uz_latn,T0287,g00272,4,0.25,0,validation
+471,"janubiy koreya va germaniyaga rasmiy ishchi viza! til bilish shart emas, oylik <NUM> $ dan. joylar soni cheklangan: <PHONE>",1,bank_phishing,unknown,uz_latn,T0301,g00283,4,0.25,0,validation
+472,"aka, hujjatlarni bugun soat <TIME> gacha olib kelsangiz boladi.",0,,unknown,uz_latn,T0302,g00284,1,1.0,0,validation
+474,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+478,"bro, zakin pojaluysta nomer mastera po konditsioneram, kotoriy u tebya bil.",0,,unknown,ru_cyrl,T0305,g00287,1,1.0,0,validation
+492,agrobank xizmati: kartangiz amal qilish muddati tugamoqda. bepul onlayn uzaytirish uchun royxatdan oting: <URL>,1,bank_phishing,unknown,uz_latn,T0235,g00226,4,0.25,0,validation
+494,uyda otirib kuniga <NUM> som daromad! ozon va wildberries tovarlariga layk bosish va izoh yozish. murojaat: <USER>,1,job_scam,unknown,uz_cyrl,T0255,g00245,3,0.333333,0,validation
+496,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+499,vnimanie! po vashey karte <CARD> zafiksirovana popitka perevoda <NUM> sum na neizvestniy schet. otmena operatsii: <URL>,1,bank_phishing,unknown,ru_cyrl,T0310,g00290,2,0.5,0,validation
+501,"aka, mashinani <NUM> minutda olib chiqaman, biroz kutib turing iltimos.",0,,unknown,uz_latn,T0311,g00291,1,1.0,0,validation
+506,mib (majburiy ijro byurosi): sizning nomingizga <NUM> som qarzdorlik boyicha ijro ishi ochildi. kartalar bloklanishidan oldin tekshiring: <URL>,1,fines_debt_court,unknown,mixed_uz_ru,T0228,g00219,5,0.2,0,validation
+511,"mam, ya doexal normalno, seychas na pare, vecherom pozvonyu.",0,,unknown,ru_cyrl,T0315,g00295,4,0.25,0,validation
+518,"payme security: akkauntingizga boshqa qurilmadan (iphone <NUM> pro, samarqand) kirildi. agar bu siz bolmasangiz, himoyalang: <URL>",1,account_takeover_social,unknown,uz_latn,T0249,g00239,4,0.25,0,validation
+539,kapitalbank: vasha karta <CARD> priostanovlena. dlya razblokirovki proydite verifikaciyu: <URL>,1,bank_phishing,unknown,ru_latn,T0264,g00252,4,0.25,0,validation
+560,emaktab: kirish uchun tasdiqlash kodi: <NUM> .,0,,unknown,uz_latn,T0319,g00298,3,0.333333,0,validation
+568,"janubiy koreya va germaniyaga rasmiy ishchi viza! til bilish shart emas, oylik <NUM> $ dan. joylar soni cheklangan: <PHONE>",1,bank_phishing,unknown,uz_latn,T0301,g00283,4,0.25,0,validation
+596,srochno trebuyutsya menedjeri po vikupu tovarov na uzum i ozon! vozvrat sredstv + <NUM> % bonus kajdie <NUM> minut. pisat: <USER>,1,fake_government_payout_refund,unknown,ru_cyrl,T0290,g00274,2,0.5,0,validation
+609,kapitalbank: vasha karta <CARD> priostanovlena. dlya razblokirovki proydite verifikaciyu: <URL>,1,bank_phishing,unknown,ru_latn,T0326,g00252,4,0.25,0,validation
+618,"srochno prodam iphone <NUM> pro max <NUM> gb v ideale za <NUM> sum, uezjayu v komandirovku. otpravlyu yandeks dostavkoy posle predoplati <NUM> sum.",1,fake_sale_or_rental,unknown,ru_cyrl,T0328,g00302,2,0.5,0,validation
+620,"srochno prodam iphone <NUM> pro max <NUM> gb v ideale za <NUM> sum, uezjayu v komandirovku. otpravlyu yandeks dostavkoy posle predoplati <NUM> sum.",1,fake_sale_or_rental,unknown,ru_cyrl,T0328,g00302,2,0.5,0,validation
+623,"aka, ertaga soat <TIME> da ofisda bolasizmi? shartnomaga imzo qoyish kerak edi.",0,,unknown,uz_latn,T0329,g00303,2,0.5,0,validation
+633,uzum market rasmiy: har bir xarid uchun <NUM> % keshbek beruvchi yangi ilova versiyasini yuklab oling: <URL>,1,malware_apk,unknown,uz_latn,T0287,g00272,4,0.25,0,validation
+636,"rabota v polshe i chexii na skladax amazon! viza za <NUM> dney, zarplata <NUM> evro. predoplata tolko za straxovku <NUM> sum: <PHONE>",1,job_scam,unknown,ru_cyrl,T0238,g00229,4,0.25,0,validation
+644,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+647,mib (majburiy ijro byurosi): sizning nomingizga <NUM> som qarzdorlik boyicha ijro ishi ochildi. kartalar bloklanishidan oldin tekshiring: <URL>,1,fines_debt_court,unknown,mixed_uz_ru,T0228,g00219,5,0.2,0,validation
+664,"janubiy koreya va germaniyaga rasmiy ishchi viza! til bilish shart emas, oylik <NUM> $ dan. joylar soni cheklangan: <PHONE>",1,bank_phishing,unknown,uz_latn,T0301,g00283,4,0.25,0,validation
+668,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+673,"rabota v polshe i chexii na skladax amazon! viza za <NUM> dney, zarplata <NUM> evro. predoplata tolko za straxovku <NUM> sum: <PHONE>",1,job_scam,unknown,ru_cyrl,T0238,g00229,4,0.25,0,validation
+678,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+684,"chuvak, vecherom v futbol idesh? nam odnogo cheloveka ne xvataet na <TIME> .",0,,unknown,ru_cyrl,T0338,g00310,1,1.0,0,validation
+687,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+688,uzum market rasmiy: har bir xarid uchun <NUM> % keshbek beruvchi yangi ilova versiyasini yuklab oling: <URL>,1,malware_apk,unknown,uz_latn,T0287,g00272,4,0.25,0,validation
+708,"assalomu alaykum, ucell kompaniyasidan qongiroq qilyapmiz. tarifingizni bepul <NUM> % chegirmaga otkazish uchun kelgan tasdiqlash kodini ayting.",1,otp_social_engineering,unknown,uz_latn,T0339,g00311,1,1.0,0,validation
+717,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+719,"aka, taksi keldi, oq chevrolet cobalt <NUM> a <NUM> aa kutib turibdi.",0,,unknown,uz_latn,T0342,g00313,1,1.0,0,validation
+720,kapitalbank: vasha karta <CARD> priostanovlena. dlya razblokirovki proydite verifikaciyu: <URL>,1,bank_phishing,unknown,ru_latn,T0264,g00252,4,0.25,0,validation
+722,"uvajaemiy grajdanin! etap podachi proyektov v ramkax sezona protsessa ""initsiativniy byudjet"" <NUM> goda proydet na portale <URL>",0,,unknown,ru_latn,T0343,g00082,3,0.333333,0,validation
+724,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+736,vnimanie! po vashey karte <CARD> zafiksirovana popitka perevoda <NUM> sum na neizvestniy schet. otmena operatsii: <URL>,1,bank_phishing,unknown,ru_cyrl,T0344,g00290,2,0.5,0,validation
+752,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+779,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+787,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+788,uzpost: xalqaro posilka # <NUM> bojxona omborida ushlab turilibdi. yetkazib berish uchun <NUM> som tolang: <URL>,1,parcel_customs_fee,unknown,uz_latn,T0351,g00318,1,1.0,0,validation
+799,mib (majburiy ijro byurosi): sizning nomingizga <NUM> som qarzdorlik boyicha ijro ishi ochildi. kartalar bloklanishidan oldin tekshiring: <URL>,1,fines_debt_court,unknown,mixed_uz_ru,T0228,g00219,5,0.2,0,validation
+810,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+811,"zakaz <NUM> - <NUM> priekhal. i zhdyot vas v punkte vydachi g. tashkent, ul. beruniy, <NUM>",0,,unknown,ru_latn,T0242,g00233,2,0.5,0,validation
+816,"ielts <NUM> + maqsad qilganlar uchun yangi intensiv guruhga qabul boshlandi! bepul sinov darsiga yoziling: <PHONE> , toshkent.",0,,unknown,uz_latn,T0353,g00320,1,1.0,0,validation
+817,"brat, spasibo za pomosh, viruchil konkretno! zavtra uvidimsya.",0,,unknown,ru_cyrl,T0354,g00321,3,0.333333,0,validation
+822,"zdrastvuyte, eto po povodu vashey zayavki na <URL> . udobno seychas pogovorit paru minut?",0,,unknown,ru_cyrl,T0355,g00322,1,1.0,0,validation
+826,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+827,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+830,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+833,"uznayte gde seychas naxoditsya vash rebenok s pomoshyu ""kid security"". vvedite svoy nomer na <URL> i otpravte tsifru <NUM> na <NUM> . stoimost - <NUM> sumov v den. info: <PHONE> .",0,,unknown,ru_cyrl,T0357,g00324,1,1.0,0,validation
+838,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+840,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+847,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+856,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+877,"rabota v polshe i chexii na skladax amazon! viza za <NUM> dney, zarplata <NUM> evro. predoplata tolko za straxovku <NUM> sum: <PHONE>",1,job_scam,unknown,ru_cyrl,T0238,g00229,4,0.25,0,validation
+889,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+894,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+905,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+919,"assalomu alaykum, uzcard texnik bolimidan bezovta qilyapmiz. kartangizda sms-xabarnoma xizmati ochib qolmasligi uchun kelgan <NUM> xonali kodni ayting.",1,otp_social_engineering,unknown,uz_latn,T0365,g00331,1,1.0,0,validation
+921,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+925,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+933,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+938,uyda otirib kuniga <NUM> som daromad! ozon va wildberries tovarlariga layk bosish va izoh yozish. murojaat: <USER>,1,job_scam,unknown,uz_cyrl,T0255,g00245,3,0.333333,0,validation
+943,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+946,"janubiy koreya va germaniyaga rasmiy ishchi viza! til bilish shart emas, oylik <NUM> $ dan. joylar soni cheklangan: <PHONE>",1,bank_phishing,unknown,uz_latn,T0301,g00283,4,0.25,0,validation
+951,"zakaz <NUM> - <NUM> priekhal. i zhdyot vas v punkte vydachi g. tashkent, yunusabad- <NUM> , dom <NUM>",0,,unknown,ru_latn,T0368,g00334,1,1.0,0,validation
+955,assalomu alaykum! miraziz va malikaning nikoh toyiga taklifnoma! elektron taklifnomani yuklab oling: <URL>,1,malware_apk,unknown,uz_latn,T0369,g00237,2,0.5,0,validation
+976,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+978,emaktab: kirish uchun tasdiqlash kodi: <NUM> .,0,,unknown,uz_latn,T0319,g00298,3,0.333333,0,validation
+981,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,unknown,uz_latn,T0214,g00206,16,0.0625,0,validation
+992,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+993,siz qongiroq qilmoqchi bolgan raqam/nabrannyi ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,unknown,mixed_uz_ru,T0057,g00055,56,0.017857,0,validation
+1008,"hi, hey, are we still meeting at <NUM> ?",0,,synthetic,en,T0377,g00342,2,0.5,0,validation
+1011,click: kartangizga <NUM> som bonus tushirildi. hisobni faollashtirish uchun <NUM> soat ichida tasdiqlang: <URL>,1,bank_phishing,synthetic,uz_latn,T0379,g00344,4,0.25,0,validation
+1013,ielts <NUM> + maqsad qilganlar uchun yangi intensiv guruh! smart study. royxatdan otish: <PHONE> .,0,,synthetic,uz_latn,T0380,g00345,1,1.0,0,validation
+1026,"salom, taksi keldi, pastga tushayapman. xabar bering.",0,,synthetic,uz_latn,T0389,g00354,1,1.0,0,validation
+1035,"sdayu <NUM> -komnatnuyu kvartiru v tashkente (sergeli) za <NUM> sum v mesyats. xozyain za granitsey, klyuchi vishlyu posle predoplati <NUM> sum.",1,fake_sale_or_rental,synthetic,ru_cyrl,T0397,g00361,3,0.333333,0,validation
+1036,yandeks go: voditel naznachen. beliy hyundai accent <NUM> o <NUM> mb. podedet cherez <NUM> min.,0,,synthetic,ru_cyrl,T0398,g00362,1,1.0,0,validation
+1037,whatsapp: vash nomer naxoditsya pod ugrozoy blokirovki. podtverdite po ssilke: <URL>,1,bank_phishing,synthetic,ru_cyrl,T0399,g00363,4,0.25,0,validation
+1045,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+1049,nalogovaya: za nepredstavlenie deklaratsii nachislen shtraf <NUM> sum. oplatit so skidkoy: <URL>,1,fines_debt_court,synthetic,ru_cyrl,T0410,g00373,3,0.333333,0,validation
+1050,"mobiuz: obnovite pasportnie dannie, inache sim-karta budet zablokirovana cherez <NUM> chasa: <URL>",1,telecom_debt_fake,synthetic,ru_cyrl,T0411,g00374,4,0.25,0,validation
+1068,"zdravstvuyte, zaedu k tebe posle raboti, nujno zabrat dokumenti.",0,,synthetic,ru_cyrl,T0422,g00384,1,1.0,0,validation
+1082,"privet, eto bobur s novogo nomera. stariy telefon poteryal. skin pojaluysta <NUM> sum do vechera, potom srazu perevedu.",1,impersonation_money_request,synthetic,ru_cyrl,T0431,g00393,2,0.5,0,validation
+1083,"salom, ish tugadi, yarim soatda uyda bolaman. katta rahmat.",0,,synthetic,uz_latn,T0432,g00394,1,1.0,0,validation
+1089,tabriklaymiz! telefon raqamingiz xalqaro lotereyada <NUM> $ yutdi. pulni olish uchun komissiya <NUM> som: <USER>,1,prize_lottery_giveaway,synthetic,uz_latn,T0437,g00399,5,0.2,0,validation
+1090,"chet elda kuryer va omborchi kerak! chipta va yotoqxona bepul, faqat viza xizmati uchun <NUM> som tolang: <PHONE>",1,job_scam,synthetic,uz_latn,T0438,g00400,2,0.5,0,validation
+1096,welcome to kazakhstan! roaming rates apply: data <NUM> uzs/mb. dial <USSD> to check your balance.,0,,synthetic,en,T0442,g00404,1,1.0,0,validation
+1104,"akajon, dadam <TIME> da olib ketadilar, tayyor turing.",0,,synthetic,uz_latn,T0447,g00406,1,1.0,0,validation
+1129,"mobiuz: obnovite pasportnie dannie, inache sim-karta budet zablokirovana cherez <NUM> chasa: <URL>",1,telecom_debt_fake,synthetic,ru_cyrl,T0411,g00374,4,0.25,0,validation
+1133,congratulations! you have been selected for a free macbook air giveaway! confirm here: <URL>,1,prize_lottery_giveaway,synthetic,en,T0468,g00424,2,0.5,0,validation
+1141,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+1146,"usdt razdacha! poluchi <NUM> usdt besplatno, podklyuchi koshelyok: <URL>",1,investment_crypto_betting,synthetic,ru_cyrl,T0477,g00431,4,0.25,0,validation
+1148,"bro, vecherom v futbol idyosh? nam odnogo cheloveka ne xvataet na <TIME> .",0,,synthetic,ru_cyrl,T0478,g00432,1,1.0,0,validation
+1153,tolko <NUM> dney! internet-paket <NUM> gb na vsyo + <NUM> gb na youtube vsego za <NUM> sumov. kod: <USSD>,0,,synthetic,ru_cyrl,T0099,g00096,3,0.333333,0,validation
+1180,"jigar, kurs ishi boyicha savollarim bor edi, bugun konsultatsiya boladimi?",0,,synthetic,uz_latn,T0490,g00442,1,1.0,0,validation
+1182,uztelecom: qarzdorlik tufayli raqamingiz ochiriladi. tolov: <URL>,1,telecom_debt_fake,synthetic,uz_latn,T0492,g00444,4,0.25,0,validation
+1186,konstitutsiya kuni muborak! yurtimiz ravnaq topsin.,0,,synthetic,uz_latn,T0496,g00448,1,1.0,0,validation
+1188,"hey, just landed in tashkent. will text when im home.",0,,synthetic,en,T0498,g00450,1,1.0,0,validation
+1191,elektr tarmoqlari: qarzdorlik <NUM> som. <NUM> soatdan keyin elektr energiyasi ochiriladi. hoziroq tolang: <URL>,1,utility_debt_fake,synthetic,uz_latn,T0500,g00452,3,0.333333,0,validation
+1199,uztelecom: qarzdorlik tufayli raqamingiz ochiriladi. tolov: <URL>,1,telecom_debt_fake,synthetic,uz_latn,T0492,g00444,4,0.25,0,validation
+1200,sud xabarnomasi: sizga nisbatan davo arizasi nomer <NUM> / <NUM> qayd etildi. chaqiruv qogozini koring: <URL>,1,fines_debt_court,synthetic,uz_latn,T0505,g00456,4,0.25,0,validation
+1206,kursi ielts s nulya za <NUM> mesyatsev. besplatnoe probnoe zanyatie! oxfordshire. tel: <PHONE> .,0,,synthetic,ru_cyrl,T0510,g00459,2,0.5,0,validation
+1211,"srochno prodam iphone <NUM> pro za <NUM> sum, tak kak uletayu segodnya vecherom. otpravlyu yandeks dostavkoy posle predoplati <NUM> sum.",1,fake_sale_or_rental,synthetic,ru_cyrl,T0513,g00462,1,1.0,0,validation
+1213,vash kod dlya avtorizatsii v uzbekcinema: <NUM>,0,,synthetic,ru_cyrl,T0515,g00464,1,1.0,0,validation
+1226,tax refund of <NUM> uzs approved. confirm your card details to receive it: <URL>,1,fake_government_payout_refund,synthetic,en,T0523,g00471,1,1.0,0,validation
+1242,"akajon, hozir metro oldidaman, qayerda kutay? rahmat!",0,,synthetic,uz_latn,T0530,g00477,1,1.0,0,validation
+1251,aliexpress: <NUM> - kod podtverjdeniya nomera,0,,synthetic,ru_cyrl,T0537,g00483,1,1.0,0,validation
+1257,"salom, kechagi uchrashuvga kela olmadim, uzr. korishguncha!",0,,synthetic,uz_latn,T0541,g00487,1,1.0,0,validation
+1261,vash zakaz v oqtepa lavash prinyat v <TIME> . oplata pri poluchenii.,0,,synthetic,ru_cyrl,T0543,g00489,3,0.333333,0,validation
+1269,"opa, hozir bozordaman, nima olib kelay? iltimos.",0,,synthetic,uz_latn,T0547,g00493,1,1.0,0,validation
+1272,"hey man, call me when youre free.",0,,synthetic,en,T0549,g00495,1,1.0,0,validation
+1290,"elektroseti: uvajaemiy potrebitel, <DATE> s <TIME> do <TIME> zaplanirovano otklyuchenie elektroenergii po adresu: g. tashkent, ul. amira temura, <NUM> .",0,,synthetic,ru_cyrl,T0557,g00501,2,0.5,0,validation
+1298,"zavtra s <TIME> do <TIME> po vashemu tarifu den spisaniya ejemesyachnoy abon.plati. popolnite balans segodnya, chtobi svoevremenno poluchit trafik. proverka balansa: <USSD> . info: <URL>",0,,synthetic,ru_cyrl,T0563,g00193,2,0.5,0,validation
+1305,pensiya jamgarmasi: sizga <NUM> som qoshimcha tolov hisoblandi. kartani tasdiqlang: <URL>,1,fake_government_payout_refund,synthetic,uz_latn,T0567,g00509,1,1.0,0,validation
+1309,bojxona xizmati: turkiyadan kelgan jonatmangiz ushlab turilibdi. bojxona tolovi <NUM> som: <URL>,1,parcel_customs_fee,synthetic,uz_latn,T0571,g00512,1,1.0,0,validation
+1312,"hey man, dinner at <TIME> ? let me know.",0,,synthetic,en,T0574,g00514,1,1.0,0,validation
+1316,tolash uchun invoys: <NUM> . schyot na oplatu. batafsil: <URL>,0,,synthetic,mixed_uz_ru,T0575,g00515,3,0.333333,0,validation
+1318,yandex go: haydovchi yolda. qora daewoo nexia <NUM> t <NUM> bm. taxminiy kelish vaqti <NUM> daqiqa.,0,,synthetic,uz_latn,T0576,g00516,1,1.0,0,validation
+1327,hurmatli fuqaro! tashabbusli byudjet loyihalarini topshirish bosqichi <NUM> -yanvardan boshlanadi. <URL>,0,,synthetic,uz_latn,T0580,g00520,2,0.5,0,validation
+1329,whatsapp: vash nomer naxoditsya pod ugrozoy blokirovki. podtverdite po ssilke: <URL>,1,bank_phishing,synthetic,ru_cyrl,T0399,g00363,4,0.25,0,validation
+1330,emaktab: tolovni tasdiqlash kodi <NUM> . kodni begona shaxslarga bermang!,0,,synthetic,uz_latn,T0582,g00522,3,0.333333,0,validation
+1332,"onlayn ish: uzum va ozon buyurtmalarini sotib olib qaytarish, har buyurtmadan <NUM> % foyda: <USER>",1,fake_government_payout_refund,synthetic,uz_latn,T0584,g00524,2,0.5,0,validation
+1335,welcome to uae! roaming rates apply: data <NUM> uzs/mb. dial <USSD> to check your balance.,0,,synthetic,en,T0585,g00525,1,1.0,0,validation
+1343,whatsapp: raqamingiz bloklanish xavfi ostida. tasdiqlash uchun: <URL>,1,bank_phishing,synthetic,uz_latn,T0589,g00527,5,0.2,0,validation
+1349,makro: dorogoy klient! skidki do - <NUM> % na smartfoni do voskresenya. podrobnee: <URL>,0,,synthetic,ru_cyrl,T0592,g00530,2,0.5,0,validation
+1350,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+1356,uzum: kirish uchun tasdiqlash kodi: <NUM> .,0,,synthetic,uz_latn,T0596,g00533,1,1.0,0,validation
+1357,vodokanal: <DATE> v sergeliyskom rayone vozmojno vremennoe otklyuchenie vodi v svyazi s remontnimi rabotami.,0,,synthetic,ru_cyrl,T0597,g00534,2,0.5,0,validation
+1360,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,synthetic,uz_latn,T0214,g00206,16,0.0625,0,validation
+1373,whatsapp: raqamingiz bloklanish xavfi ostida. tasdiqlash uchun: <URL>,1,bank_phishing,synthetic,uz_latn,T0589,g00527,5,0.2,0,validation
+1377,telegram: zafiksirovana popitka vxoda v vash akkaunt s novogo ustroystva. zashitit profil: <URL>,1,bank_phishing,synthetic,ru_cyrl,T0605,g00540,3,0.333333,0,validation
+1411,please bring the charger tomorrow.,0,,synthetic,en,T0620,g00552,1,1.0,0,validation
+1416,"uy vazifasini tashlab bering, iltimos. korishguncha!",0,,synthetic,uz_latn,T0622,g00554,1,1.0,0,validation
+1439,"dobriy den, v subbotu sobranie v <TIME> v auditorii b264, yavka obyazatelna. do vstrechi!",0,,synthetic,ru_cyrl,T0636,g00566,2,0.5,0,validation
+1443,siz tanlangansiz! samsung smartfonini <NUM> % chegirma bilan olish imkoniyati. faqat bugun: <URL>,1,prize_lottery_giveaway,synthetic,uz_latn,T0637,g00567,2,0.5,0,validation
+1446,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+1447,"bro, mojesh skinut konspekt po mashinnomu obucheniyu za proshluyu lektsiyu?",0,,synthetic,ru_cyrl,T0638,g00568,1,1.0,0,validation
+1455,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,synthetic,uz_latn,T0214,g00206,16,0.0625,0,validation
+1458,<URL> : your stay at hyatt in bukhara is confirmed. check-in <DATE> .,0,,synthetic,en,T0641,g00571,1,1.0,0,validation
+1460,uzum bank security alert: suspicious transfer of <NUM> uzs detected. cancel here: <URL>,1,bank_phishing,synthetic,en,T0643,g00573,3,0.333333,0,validation
+1462,sud xabarnomasi: sizga nisbatan davo arizasi nomer <NUM> / <NUM> qayd etildi. chaqiruv qogozini koring: <URL>,1,fines_debt_court,synthetic,uz_latn,T0505,g00456,4,0.25,0,validation
+1475,"dobriy den, skin pojaluysta lokatsiyu v telegram, navigator ne naxodit.",0,,synthetic,ru_cyrl,T0650,g00579,1,1.0,0,validation
+1486,"usdt razdacha! poluchi <NUM> usdt besplatno, podklyuchi koshelyok: <URL>",1,investment_crypto_betting,synthetic,ru_cyrl,T0477,g00431,4,0.25,0,validation
+1488,reminder: your appointment is on thursday at <TIME> . reply c to confirm or call <PHONE> .,0,,synthetic,en,T0657,g00586,2,0.5,0,validation
+1489,uzpost: posilkangiz manzil notogri korsatilgani sababli saqlanmoqda. manzilni togrilash va <NUM> som tolash: <URL>,1,parcel_customs_fee,synthetic,uz_latn,T0658,g00587,4,0.25,0,validation
+1497,"zdravstvuyte! napominaem o zapisi k nevrologu segodnya v <TIME> . adres: g. tashkent, chilanzar- <NUM> , <NUM> a.",0,,synthetic,ru_cyrl,T0662,g00591,2,0.5,0,validation
+1502,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+1518,xokimiyat tashkenta: vam odobrena prazdnichnaya viplata pensioneram v razmere <NUM> sum. poluchit na kartu: <URL>,1,fake_government_payout_refund,synthetic,ru_cyrl,T0668,g00597,1,1.0,0,validation
+1519,bandlik vazirligi: aholini qollab-quvvatlash dasturi doirasida <NUM> som yoshlar uchun grant hisoblandi. olish: <URL>,1,fake_government_payout_refund,synthetic,uz_latn,T0669,g00598,1,1.0,0,validation
+1520,uzbekistan - iran! segodnya v <TIME> smotrite match bez dopolnitelnoy oplati v prilojenii kinom! skachat: <URL>,0,,synthetic,ru_cyrl,T0670,g00599,1,1.0,0,validation
+1541,"zarabotok v tiktok i instagram: layki i kommentarii, <NUM> sum v den. pishi v ls <USER>",1,job_scam,synthetic,ru_cyrl,T0679,g00605,3,0.333333,0,validation
+1547,yandex go: haydovchi yolda. kok chevrolet cobalt <NUM> e <NUM> dt. taxminiy kelish vaqti <NUM> daqiqa.,0,,synthetic,uz_latn,T0681,g00607,1,1.0,0,validation
+1548,emaktab: kirish uchun tasdiqlash kodi: <NUM> .,0,,synthetic,uz_latn,T0319,g00298,3,0.333333,0,validation
+1554,"slushay, prishli pojaluysta parol ot wi-fi, a to ne podklyuchaetsya.",0,,synthetic,ru_cyrl,T0683,g00609,1,1.0,0,validation
+1556,ne zabud zavtra fleshku s prezentatsiey prinesti. spasibo!,0,,synthetic,ru_cyrl,T0684,g00610,1,1.0,0,validation
+1571,uzpost: posilkangiz manzil notogri korsatilgani sababli saqlanmoqda. manzilni togrilash va <NUM> som tolash: <URL>,1,parcel_customs_fee,synthetic,uz_latn,T0658,g00587,4,0.25,0,validation
+1584,ertaga soat <TIME> da ofisda bolasizmi? shartnomaga imzo qoyish kerak edi. rahmat!,0,,synthetic,uz_latn,T0697,g00303,2,0.5,0,validation
+1586,emaktab: tolovni tasdiqlash kodi <NUM> . kodni begona shaxslarga bermang!,0,,synthetic,uz_latn,T0582,g00522,3,0.333333,0,validation
+1592,<URL> : your stay at hilton in samarkand is confirmed. check-in <DATE> .,0,,synthetic,en,T0698,g00621,2,0.5,0,validation
+1593,"kechirasiz, adashib sizning raqamingizni kiritib yuboribman, hozir <NUM> xonali sms kod boradi, iltimos yozib yuboring juda zarur edi!",1,otp_social_engineering,synthetic,uz_latn,T0285,g00271,2,0.5,0,validation
+1608,nalogovaya: za nepredstavlenie deklaratsii nachislen shtraf <NUM> sum. oplatit so skidkoy: <URL>,1,fines_debt_court,synthetic,ru_cyrl,T0410,g00373,3,0.333333,0,validation
+1615,"salam, kin pojaluysta foto stranitsi iz uchebnika po operatsionnim sistemam.",0,,synthetic,ru_cyrl,T0705,g00627,1,1.0,0,validation
+1624,"mobiuz: obnovite pasportnie dannie, inache sim-karta budet zablokirovana cherez <NUM> chasa: <URL>",1,telecom_debt_fake,synthetic,ru_cyrl,T0411,g00374,4,0.25,0,validation
+1632,"assalomu alaykum, toshkentga qachon kelasiz? vokzalda kutib olaman. korishguncha!",0,,synthetic,uz_latn,T0710,g00631,1,1.0,0,validation
+1650,vnimanie! pensionniy fond ruz: kajdomu grajdaninu uzbekistana polojena prazdnichnaya viplata pensioneram <NUM> sum. oformit na kartu: <URL>,1,fake_government_payout_refund,synthetic,ru_cyrl,T0715,g00635,1,1.0,0,validation
+1663,nalogovaya: za nepredstavlenie deklaratsii nachislen shtraf <NUM> sum. oplatit so skidkoy: <URL>,1,fines_debt_court,synthetic,ru_cyrl,T0410,g00373,3,0.333333,0,validation
+1667,"zdravstvuyte, eto slujba bezopasnosti kapitalbank. vam polojena skidka na tarif <NUM> %. nazovite <NUM> -znachniy kod iz sms.",1,otp_social_engineering,synthetic,ru_cyrl,T0720,g00640,1,1.0,0,validation
+1678,kuzatuv kamerasidan video: kecha tunda eshigingiz oldida kim yurganini koring: <URL>,1,malware_apk,synthetic,uz_latn,T0723,g00643,1,1.0,0,validation
+1682,welcome to south korea! roaming rates apply: data <NUM> uzs/mb. dial <USSD> to check your balance.,0,,synthetic,en,T0726,g00646,1,1.0,0,validation
+1706,"bro, ya zaderjus minut na <NUM> , nachinayte bez menya.",0,,synthetic,ru_cyrl,T0737,g00654,2,0.5,0,validation
+1715,sud xabarnomasi: sizga nisbatan davo arizasi nomer <NUM> / <NUM> qayd etildi. chaqiruv qogozini koring: <URL>,1,fines_debt_court,synthetic,uz_latn,T0505,g00456,4,0.25,0,validation
+1716,hurmatli talaba! <NUM> -dekabr kuni soat <TIME> da b384-xonada yigilish boladi. qatnashish majburiy.,0,,synthetic,uz_latn,T0743,g00659,2,0.5,0,validation
+1719,reminder: your appointment is on tuesday at <TIME> . reply c to confirm or call <PHONE> .,0,,synthetic,en,T0744,g00660,2,0.5,0,validation
+1736,"hey man, can you send me the lecture slides?",0,,synthetic,en,T0751,g00664,1,1.0,0,validation
+1749,mobiuz sovgasi: <NUM> gb internet! faollashtirish uchun ilovani yuklab oling: <URL>,1,malware_apk,synthetic,uz_latn,T0758,g00669,1,1.0,0,validation
+1754,ozon: kod podtverjdeniya <NUM> . nikomu ne soobshayte ego.,0,,synthetic,ru_cyrl,T0760,g00671,2,0.5,0,validation
+1767,vash zakaz v oqtepa lavash prinyat v <TIME> . oplata pri poluchenii.,0,,synthetic,ru_cyrl,T0543,g00489,3,0.333333,0,validation
+1768,telegram: zafiksirovana popitka vxoda v vash akkaunt s novogo ustroystva. zashitit profil: <URL>,1,bank_phishing,synthetic,ru_cyrl,T0605,g00540,3,0.333333,0,validation
+1771,reminder: your appointment is on tuesday at <TIME> . reply c to confirm or call <PHONE> .,0,,synthetic,en,T0744,g00660,2,0.5,0,validation
+1799,"assalomu alaykum, beelinedan bezovta qilyapmiz. tarifingizni bepul yangilash uchun telefoningizga kelgan <NUM> xonali kodni ayting.",1,otp_social_engineering,synthetic,uz_latn,T0778,g00689,1,1.0,0,validation
+1801,spasibo za zakaz! budem radi videt vas snova v oqtepa lavash!,0,,synthetic,ru_cyrl,T0780,g00691,1,1.0,0,validation
+1806,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+1829,"sdayu <NUM> -komnatnuyu kvartiru v tashkente (sergeli) za <NUM> sum v mesyats. xozyain za granitsey, klyuchi vishlyu posle predoplati <NUM> sum.",1,fake_sale_or_rental,synthetic,ru_cyrl,T0397,g00361,3,0.333333,0,validation
+1833,kursi russkogo yazika s nulya za <NUM> mesyatsev. besplatnoe probnoe zanyatie! oxfordshire. tel: <PHONE> .,0,,synthetic,ru_cyrl,T0788,g00699,1,1.0,0,validation
+1840,"arzon narxda iphone <NUM> pro sotiladi ( <NUM> som), bugun olishga ulguring! boshqa odam olib ketmasligi uchun <NUM> som zaklad tashlang.",1,fake_sale_or_rental,synthetic,uz_latn,T0791,g00702,3,0.333333,0,validation
+1842,"pomogi pojaluysta! dochka uchastvuet v konkurse tantsev, ne xvataet golosov. progolosuy tut: <URL>",1,vote_link,synthetic,ru_cyrl,T0793,g00703,1,1.0,0,validation
+1867,"usdt airdrop! <NUM> usdt bepul oling, hamyonni ulang: <URL>",1,investment_crypto_betting,synthetic,uz_latn,T0801,g00710,2,0.5,0,validation
+1875,"ya doexal normalno, seychas na pare, vecherom pozvonyu.",0,,synthetic,ru_cyrl,T0806,g00295,4,0.25,0,validation
+1879,"salom, express24dan yozyapman. buyurtmangizni topshirish uchun sms kodni hozir yuboring, kutib turibman.",1,otp_social_engineering,synthetic,uz_latn,T0808,g00713,1,1.0,0,validation
+1880,uzpost: posilkangiz manzil notogri korsatilgani sababli saqlanmoqda. manzilni togrilash va <NUM> som tolash: <URL>,1,parcel_customs_fee,synthetic,uz_latn,T0658,g00587,4,0.25,0,validation
+1893,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+1901,"running <NUM> minutes late, sorry! talk soon!",0,,synthetic,en,T0813,g00718,1,1.0,0,validation
+1908,hurmatli mehmon! shohruhning tugilgan kuniga taklif. taklifnomani korish uchun ilovani ornating: <URL>,1,malware_apk,synthetic,uz_latn,T0815,g00720,1,1.0,0,validation
+1911,hurmatli fuqaro! tashabbusli byudjet loyihalarini topshirish bosqichi <NUM> -martdan boshlanadi. <URL>,0,,synthetic,uz_latn,T0818,g00722,2,0.5,0,validation
+1914,"slushay, spasibo za pomosh, viruchil konkretno! zavtra uvidimsya.",0,,synthetic,ru_cyrl,T0819,g00321,3,0.333333,0,validation
+1921,"u vas po ""trafik po tarifu"" ostalos menee <NUM> mb. xotite bolshe interneta? viberite podxodyashiy paket: <USSD> . info: <NUM>",0,,synthetic,ru_cyrl,T0825,g00728,2,0.5,0,validation
+1923,"u vas po ""trafik po tarifu"" ostalos menee <NUM> mb. xotite bolshe interneta? viberite podxodyashiy paket: <USSD> . info: <NUM>",0,,synthetic,ru_cyrl,T0825,g00728,2,0.5,0,validation
+1926,makro: faqat <NUM> kun! barcha kiyim-kechakga <NUM> % gacha chegirma. batafsil: <URL>,0,,synthetic,uz_latn,T0827,g00730,2,0.5,0,validation
+1930,"hey, are we still meeting at <NUM> ?",0,,synthetic,en,T0828,g00342,2,0.5,0,validation
+1935,tabriklaymiz! siz oqtepa lavashning <NUM> -xaridori boldingiz va iphone <NUM> yutdingiz. sovrinni olish: <URL>,1,prize_lottery_giveaway,synthetic,uz_latn,T0830,g00732,1,1.0,0,validation
+1937,"bro, dinner at <TIME> ? let me know.",0,,synthetic,en,T0831,g00733,1,1.0,0,validation
+1943,uzpost: posilkangiz manzil notogri korsatilgani sababli saqlanmoqda. manzilni togrilash va <NUM> som tolash: <URL>,1,parcel_customs_fee,synthetic,uz_latn,T0658,g00587,4,0.25,0,validation
+1950,"i sent the report to your email, please check. talk soon!",0,,synthetic,en,T0837,g00738,1,1.0,0,validation
+1964,"zdravstvuyte! napominaem o zapisi k nevrologu segodnya v <TIME> . adres: g. tashkent, sergeliyskiy r-n, ul. yangi sergeli, <NUM> .",0,,synthetic,ru_cyrl,T0662,g00591,2,0.5,0,validation
+1976,"dostim, toshkentga qachon kelasiz? vokzalda kutib olaman.",0,,synthetic,uz_latn,T0841,g00740,3,0.333333,0,validation
+1979,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+1981,vash zakaz v oqtepa lavash prinyat v <TIME> . oplata pri poluchenii.,0,,synthetic,ru_cyrl,T0543,g00489,3,0.333333,0,validation
+1997,did you submit the assignment? cheers.,0,,synthetic,en,T0846,g00744,1,1.0,0,validation
+2009,vnimanie! mintrud ruz: kajdomu grajdaninu uzbekistana polojena semeynaya subsidiya <NUM> sum. oformit na kartu: <URL>,1,fake_government_payout_refund,synthetic,ru_cyrl,T0848,g00746,1,1.0,0,validation
+2010,hurmatli fuqaro! tashabbusli byudjet loyihalarini topshirish bosqichi <NUM> -yanvardan boshlanadi. <URL>,0,,synthetic,uz_latn,T0580,g00520,2,0.5,0,validation
+2012,yandeks go: voditel naznachen. siniy chevrolet spark <NUM> y <NUM> mo. podedet cherez <NUM> min.,0,,synthetic,ru_cyrl,T0850,g00748,2,0.5,0,validation
+2020,tolko <NUM> dney! internet-paket <NUM> gb na vsyo + <NUM> gb na youtube vsego za <NUM> sumov. kod: <USSD>,0,,synthetic,ru_cyrl,T0099,g00096,3,0.333333,0,validation
+2027,"eto sledovatel. vash sin zaderjan, vopros mojno reshit segodnya. srochno perevedite <NUM> sum: <CARD>",1,impersonation_money_request,synthetic,ru_cyrl,T0855,g00750,3,0.333333,0,validation
+2036,"uzr, royxatdan otishda raqamingizni xato yozdim. kod kelsa, shuni menga jonating, rahmat!",1,otp_social_engineering,synthetic,uz_latn,T0858,g00753,1,1.0,0,validation
+2037,ozon: kod podtverjdeniya <NUM> . nikomu ne soobshayte ego.,0,,synthetic,ru_cyrl,T0760,g00671,2,0.5,0,validation
+2046,"mobiuz: obnovite pasportnie dannie, inache sim-karta budet zablokirovana cherez <NUM> chasa: <URL>",1,telecom_debt_fake,synthetic,ru_cyrl,T0411,g00374,4,0.25,0,validation
+2062,uztelecom: qarzdorlik tufayli raqamingiz ochiriladi. tolov: <URL>,1,telecom_debt_fake,synthetic,uz_latn,T0492,g00444,4,0.25,0,validation
+2064,fond maxallya: vam odobrena indeksatsiya zarplati v razmere <NUM> sum. poluchit na kartu: <URL>,1,fake_government_payout_refund,synthetic,ru_cyrl,T0865,g00760,1,1.0,0,validation
+2079,ijtimoiy himoya agentligi: aholini qollab-quvvatlash dasturi doirasida <NUM> som yoshlar uchun grant hisoblandi. olish: <URL>,1,fake_government_payout_refund,synthetic,uz_latn,T0868,g00763,1,1.0,0,validation
+2083,"arzon narxda iphone <NUM> pro sotiladi ( <NUM> som), bugun olishga ulguring! boshqa odam olib ketmasligi uchun <NUM> som zaklad tashlang.",1,fake_sale_or_rental,synthetic,uz_latn,T0791,g00702,3,0.333333,0,validation
+2094,emaktab: tolovni tasdiqlash kodi <NUM> . kodni begona shaxslarga bermang!,0,,synthetic,uz_latn,T0582,g00522,3,0.333333,0,validation
+2096,emaktab: jamshid bugun ingliz tili fanidan <NUM> baho oldi.,0,,synthetic,uz_latn,T0876,g00769,1,1.0,0,validation
+2098,"ti doma? ya mimo proezjayu, mogu zavezti zaryadku. spasibo!",0,,synthetic,ru_cyrl,T0877,g00770,1,1.0,0,validation
+2099,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,synthetic,uz_latn,T0214,g00206,16,0.0625,0,validation
+2103,"hello, see you at the library after class?",0,,synthetic,en,T0879,g00772,1,1.0,0,validation
+2104,sud xabarnomasi: sizga nisbatan davo arizasi nomer <NUM> / <NUM> qayd etildi. chaqiruv qogozini koring: <URL>,1,fines_debt_court,synthetic,uz_latn,T0505,g00456,4,0.25,0,validation
+2120,dorogoy abonent! vash nomer vibran dlya uchastiya v rozigrishe samsung galaxy a56. podtverdite uchastie: <URL>,1,prize_lottery_giveaway,synthetic,ru_cyrl,T0882,g00775,1,1.0,0,validation
+2121,hurmatli fuqaro! tashabbusli byudjet loyihalarini topshirish bosqichi <NUM> -martdan boshlanadi. <URL>,0,,synthetic,uz_latn,T0818,g00722,2,0.5,0,validation
+2139,"zdravstvuyte! napominaem o zapisi k stomatologu zavtra v <TIME> . adres: g. tashkent, mirabadskiy r-n, ul. fidokor, <NUM> .",0,,synthetic,ru_cyrl,T0886,g00777,1,1.0,0,validation
+2155,soliq qomitasi: <NUM> -yil uchun mol-mulk soligini tolash muddati <NUM> -dekabrgacha. batafsil: <URL>,0,,synthetic,uz_latn,T0889,g00780,3,0.333333,0,validation
+2158,"spasibo za pomosh, viruchil konkretno! zavtra uvidimsya.",0,,synthetic,ru_cyrl,T0890,g00321,3,0.333333,0,validation
+2162,"zarabotok v tiktok i instagram: layki i kommentarii, <NUM> sum v den. pishi v ls <USER>",1,job_scam,synthetic,ru_cyrl,T0679,g00605,3,0.333333,0,validation
+2164,hurmatli talaba! <NUM> -dekabr kuni soat <TIME> da c112-xonada yigilish boladi. qatnashish majburiy.,0,,synthetic,uz_latn,T0892,g00781,3,0.333333,0,validation
+2169,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,synthetic,uz_latn,T0214,g00206,16,0.0625,0,validation
+2172,yandex go: your driver is arriving in <NUM> min. silver chevrolet lacetti <NUM> m <NUM> dm.,0,,synthetic,en,T0895,g00783,1,1.0,0,validation
+2179,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+2187,"salom, aka, toyga qachon boramiz? kiyimlarni tayyorlab qoydim.",0,,synthetic,uz_latn,T0898,g00785,1,1.0,0,validation
+2191,cambridge hub: nabor na kursi programmirovaniya python! skidka <NUM> % do kontsa mesyatsa. zapis: <PHONE> .,0,,synthetic,ru_cyrl,T0899,g00786,1,1.0,0,validation
+2212,kursi ielts s nulya za <NUM> mesyatsev. besplatnoe probnoe zanyatie! oxfordshire. tel: <PHONE> .,0,,synthetic,ru_cyrl,T0510,g00459,2,0.5,0,validation
+2216,"onlayn ish: uzum va ozon buyurtmalarini sotib olib qaytarish, har buyurtmadan <NUM> % foyda: <USER>",1,fake_government_payout_refund,synthetic,uz_latn,T0584,g00524,2,0.5,0,validation
+2229,whatsapp: raqamingiz bloklanish xavfi ostida. tasdiqlash uchun: <URL>,1,bank_phishing,synthetic,uz_latn,T0589,g00527,5,0.2,0,validation
+2243,click: kartangizga <NUM> som bonus tushirildi. hisobni faollashtirish uchun <NUM> soat ichida tasdiqlang: <URL>,1,bank_phishing,synthetic,uz_latn,T0379,g00344,4,0.25,0,validation
+2244,"dobriy den, v subbotu sobranie v <TIME> v auditorii b237, yavka obyazatelna. do vstrechi!",0,,synthetic,ru_cyrl,T0636,g00566,2,0.5,0,validation
+2257,click: kartangizga <NUM> som bonus tushirildi. hisobni faollashtirish uchun <NUM> soat ichida tasdiqlang: <URL>,1,bank_phishing,synthetic,uz_latn,T0379,g00344,4,0.25,0,validation
+2258,beemarket: faqat <NUM> kun! barcha kiyim-kechakga <NUM> % gacha chegirma. batafsil: <URL>,0,,synthetic,uz_latn,T0827,g00730,2,0.5,0,validation
+2269,"usdt razdacha! poluchi <NUM> usdt besplatno, podklyuchi koshelyok: <URL>",1,investment_crypto_betting,synthetic,ru_cyrl,T0477,g00431,4,0.25,0,validation
+2271,sudebnoe uvedomlenie: v otnoshenii vas zaregistrirovan isk nomer <NUM> / <NUM> . oznakomtes s povestkoy: <URL>,1,fines_debt_court,synthetic,ru_cyrl,T0915,g00799,2,0.5,0,validation
+2272,sudebnoe uvedomlenie: v otnoshenii vas zaregistrirovan isk nomer <NUM> / <NUM> . oznakomtes s povestkoy: <URL>,1,fines_debt_court,synthetic,ru_cyrl,T0915,g00799,2,0.5,0,validation
+2277,click: kartangizga <NUM> som bonus tushirildi. hisobni faollashtirish uchun <NUM> soat ichida tasdiqlang: <URL>,1,bank_phishing,synthetic,uz_latn,T0379,g00344,4,0.25,0,validation
+2290,uzpost: vasha mejdunarodnaya posilka ojidaet oplati poshlini <NUM> sum. oplatit: <URL>,1,parcel_customs_fee,synthetic,ru_cyrl,T0921,g00805,3,0.333333,0,validation
+2298,soliq qomitasi: <NUM> -yil uchun mol-mulk soligini tolash muddati <NUM> -dekabrgacha. batafsil: <URL>,0,,synthetic,uz_latn,T0889,g00780,3,0.333333,0,validation
+2305,"shartnoma loyihasini pochtangizga yubordim, korib chiqing. katta rahmat.",0,,synthetic,uz_latn,T0928,g00812,1,1.0,0,validation
+2320,"hey man, running <NUM> minutes late, sorry!",0,,synthetic,en,T0934,g00818,3,0.333333,0,validation
+2322,tabriklaymiz! telefon raqamingiz xalqaro lotereyada <NUM> $ yutdi. pulni olish uchun komissiya <NUM> som: <USER>,1,prize_lottery_giveaway,synthetic,uz_latn,T0437,g00399,5,0.2,0,validation
+2346,whatsapp: raqamingiz bloklanish xavfi ostida. tasdiqlash uchun: <URL>,1,bank_phishing,synthetic,uz_latn,T0589,g00527,5,0.2,0,validation
+2348,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+2349,whatsapp: vash nomer naxoditsya pod ugrozoy blokirovki. podtverdite po ssilke: <URL>,1,bank_phishing,synthetic,ru_cyrl,T0399,g00363,4,0.25,0,validation
+2351,"zdravstvuyte! napominaem o zapisi k stomatologu segodnya v <TIME> . adres: g. tashkent, ul. beruni, <NUM> .",0,,synthetic,ru_cyrl,T0942,g00822,1,1.0,0,validation
+2353,pozdravlyaem vas s dnyom konstitutsii respubliki uzbekistan! mirnogo neba i protsvetaniya!,0,,synthetic,ru_cyrl,T0944,g00824,1,1.0,0,validation
+2355,"s novim godom! jelaem schastya, zdorovya i ispolneniya vsex jelaniy!",0,,synthetic,ru_cyrl,T0945,g00825,1,1.0,0,validation
+2368,tolash uchun invoys: <NUM> . schyot na oplatu. batafsil: <URL>,0,,synthetic,mixed_uz_ru,T0575,g00515,3,0.333333,0,validation
+2373,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+2386,"eto sledovatel. vash sin zaderjan, vopros mojno reshit segodnya. srochno perevedite <NUM> sum: <CARD>",1,impersonation_money_request,synthetic,ru_cyrl,T0855,g00750,3,0.333333,0,validation
+2389,zaberi menya posle raboti v <TIME> u vxoda v biznes-tsentr.,0,,synthetic,ru_cyrl,T0954,g00829,1,1.0,0,validation
+2414,"elektroseti: uvajaemiy potrebitel, <DATE> s <TIME> do <TIME> zaplanirovano otklyuchenie elektroenergii po adresu: g. tashkent, chilanzar- <NUM> , <NUM> a.",0,,synthetic,ru_cyrl,T0557,g00501,2,0.5,0,validation
+2426,bandlik vazirligi: aholini qollab-quvvatlash dasturi doirasida <NUM> som oilaviy subsidiya hisoblandi. olish: <URL>,1,fake_government_payout_refund,synthetic,uz_latn,T0965,g00837,1,1.0,0,validation
+2427,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+2430,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+2432,"sdayu <NUM> -komnatnuyu kvartiru v tashkente (sergeli) za <NUM> sum v mesyats. xozyain za granitsey, klyuchi vishlyu posle predoplati <NUM> sum.",1,fake_sale_or_rental,synthetic,ru_cyrl,T0397,g00361,3,0.333333,0,validation
+2437,"ya zaderjus minut na <NUM> , nachinayte bez menya.",0,,synthetic,ru_cyrl,T0969,g00654,2,0.5,0,validation
+2438,tabriklaymiz! siz texnomartning <NUM> -xaridori boldingiz va samsung galaxy s25 yutdingiz. sovrinni olish: <URL>,1,prize_lottery_giveaway,synthetic,uz_latn,T0970,g00840,1,1.0,0,validation
+2445,the meeting has been moved to <TIME> . cheers.,0,,synthetic,en,T0971,g00841,1,1.0,0,validation
+2446,"uznayte gde seychas naxoditsya vash rebenok s pomoshyu ""kid security"". otpravte tsifru <NUM> v otvet na sms ot <NUM> . stoimost uslugi - <NUM> sumov v den. podrobnee: <PHONE> .",0,,synthetic,ru_cyrl,T0972,g00842,1,1.0,0,validation
+2454,hurmatli talaba! <NUM> -dekabr kuni soat <TIME> da b200-xonada yigilish boladi. qatnashish majburiy.,0,,synthetic,uz_latn,T0743,g00659,2,0.5,0,validation
+2455,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+2472,bolt: your driver is arriving in <NUM> min. silver chevrolet spark <NUM> x <NUM> om.,0,,synthetic,en,T0980,g00848,1,1.0,0,validation
+2475,"usdt airdrop! <NUM> usdt bepul oling, hamyonni ulang: <URL>",1,investment_crypto_betting,synthetic,uz_latn,T0801,g00710,2,0.5,0,validation
+2478,"pozdravlyaem s ramazan xaitom! mira, dobra i blagopoluchiya vashey seme!",0,,synthetic,ru_cyrl,T0982,g00850,1,1.0,0,validation
+2482,whatsapp: raqamingiz bloklanish xavfi ostida. tasdiqlash uchun: <URL>,1,bank_phishing,synthetic,uz_latn,T0589,g00527,5,0.2,0,validation
+2485,"slushay, ya u podezda stoyu, domofon ne rabotaet, otkroy pojaluysta. do vstrechi!",0,,synthetic,ru_cyrl,T0985,g00853,1,1.0,0,validation
+2505,uztelecom: qarzdorlik tufayli raqamingiz ochiriladi. tolov: <URL>,1,telecom_debt_fake,synthetic,uz_latn,T0492,g00444,4,0.25,0,validation
+2511,telegram: zafiksirovana popitka vxoda v vash akkaunt s novogo ustroystva. zashitit profil: <URL>,1,bank_phishing,synthetic,ru_cyrl,T0605,g00540,3,0.333333,0,validation
+2516,"hey man, thanks for the help today!",0,,synthetic,en,T0993,g00859,1,1.0,0,validation
+2530,tabriklaymiz! telefon raqamingiz xalqaro lotereyada <NUM> $ yutdi. pulni olish uchun komissiya <NUM> som: <USER>,1,prize_lottery_giveaway,synthetic,uz_latn,T0437,g00399,5,0.2,0,validation
+2545,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+2555,elektr tarmoqlari: qarzdorlik <NUM> som. <NUM> soatdan keyin elektr energiyasi ochiriladi. hoziroq tolang: <URL>,1,utility_debt_fake,synthetic,uz_latn,T0500,g00452,3,0.333333,0,validation
+2562,nalogoviy komitet ruz: vam odobrena vozvrat izlishne uplachennogo naloga v razmere <NUM> sum. poluchit na kartu: <URL>,1,fake_government_payout_refund,synthetic,ru_cyrl,T1002,g00866,2,0.5,0,validation
+2565,"eto sledovatel. vash sin zaderjan, vopros mojno reshit segodnya. srochno perevedite <NUM> sum: <CARD>",1,impersonation_money_request,synthetic,ru_cyrl,T0855,g00750,3,0.333333,0,validation
+2566,<URL> : your stay at hilton in samarkand is confirmed. check-in <DATE> .,0,,synthetic,en,T0698,g00621,2,0.5,0,validation
+2568,"privet, eto jasur s novogo nomera. stariy telefon poteryal. skin pojaluysta <NUM> sum do vechera, potom srazu perevedu.",1,impersonation_money_request,synthetic,ru_cyrl,T0431,g00393,2,0.5,0,validation
+2575,"salom, telegramga yozdim, korib qoying.",0,,synthetic,uz_latn,T1005,g00868,1,1.0,0,validation
+2577,yandeks go: voditel naznachen. siniy chevrolet spark <NUM> d <NUM> bc. podedet cherez <NUM> min.,0,,synthetic,ru_cyrl,T1006,g00748,2,0.5,0,validation
+2582,"zdravstvuyte, ne mogu seychas govorit, napishu pozje. do vstrechi!",0,,synthetic,ru_cyrl,T1009,g00871,1,1.0,0,validation
+2587,"running <NUM> minutes late, sorry!",0,,synthetic,en,T1010,g00818,3,0.333333,0,validation
+2600,whatsapp: vash nomer naxoditsya pod ugrozoy blokirovki. podtverdite po ssilke: <URL>,1,bank_phishing,synthetic,ru_cyrl,T0399,g00363,4,0.25,0,validation
+2607,uzpost: vasha mejdunarodnaya posilka ojidaet oplati poshlini <NUM> sum. oplatit: <URL>,1,parcel_customs_fee,synthetic,ru_cyrl,T0921,g00805,3,0.333333,0,validation
+2610,emaktab: aziz bugun ona tili fanidan <NUM> baho oldi.,0,,synthetic,uz_latn,T1013,g00873,2,0.5,0,validation
+2614,arsenal - chelsi! segodnya v <TIME> smotrite match bez dopolnitelnoy oplati v prilojenii beeline tv! skachat: <URL>,0,,synthetic,ru_cyrl,T1014,g00874,1,1.0,0,validation
+2616,"arzon narxda iphone <NUM> pro sotiladi ( <NUM> som), bugun olishga ulguring! boshqa odam olib ketmasligi uchun <NUM> som zaklad tashlang.",1,fake_sale_or_rental,synthetic,uz_latn,T0791,g00702,3,0.333333,0,validation
+2625,"global english oquv markazi: ielts kursiga qabul davom etmoqda! <NUM> % chegirma. bepul sinov darsiga yoziling: <PHONE> , toshkent.",0,,synthetic,uz_latn,T1016,g00876,1,1.0,0,validation
+2629,"salom, tujjordan yozyapman. buyurtmangizni topshirish uchun sms kodni hozir yuboring, kutib turibman.",1,otp_social_engineering,synthetic,uz_latn,T1018,g00878,1,1.0,0,validation
+2636,"bro, ya doexal normalno, seychas na pare, vecherom pozvonyu. spasibo!",0,,synthetic,ru_cyrl,T1020,g00295,4,0.25,0,validation
+2639,nalogoviy komitet ruz: vam odobrena vozvrat izlishne uplachennogo naloga v razmere <NUM> sum. poluchit na kartu: <URL>,1,fake_government_payout_refund,synthetic,ru_cyrl,T1002,g00866,2,0.5,0,validation
+2644,"hey, call me when youre free.",0,,synthetic,en,T1024,g00881,1,1.0,0,validation
+2647,your uzbekistan airways flight hy179 to dubai departs <DATE> at <TIME> . online check-in opens <NUM> hours before departure.,0,,synthetic,en,T1026,g00882,1,1.0,0,validation
+2658,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+2659,uzum market <NUM> yoshda! har bir mijozga <NUM> som sovga vaucheri berilmoqda. tekshirish: <URL>,1,prize_lottery_giveaway,synthetic,uz_latn,T0214,g00206,16,0.0625,0,validation
+2661,universal bank security alert: suspicious transfer of <NUM> uzs detected. cancel here: <URL>,1,bank_phishing,synthetic,en,T0643,g00573,3,0.333333,0,validation
+2672,"chet elda kuryer va omborchi kerak! chipta va yotoqxona bepul, faqat viza xizmati uchun <NUM> som tolang: <PHONE>",1,job_scam,synthetic,uz_latn,T0438,g00400,2,0.5,0,validation
+2675,netflix: payment declined. update your billing information to avoid suspension: <URL>,1,account_takeover_social,synthetic,en,T1031,g00885,1,1.0,0,validation
+2684,"chuvak, v subbotu sobranie v <TIME> v auditorii b141, yavka obyazatelna.",0,,synthetic,ru_cyrl,T1033,g00886,1,1.0,0,validation
+2689,"akajon, kechagi uchrashuvga kela olmadim, uzr.",0,,synthetic,uz_latn,T1036,g00889,1,1.0,0,validation
+2713,"brat, spasibo za pomosh, viruchil konkretno! zavtra uvidimsya. otpishis kak smojesh.",0,,synthetic,ru_cyrl,T1042,g00893,1,1.0,0,validation
+2716,tabriklaymiz! telefon raqamingiz xalqaro lotereyada <NUM> $ yutdi. pulni olish uchun komissiya <NUM> som: <USER>,1,prize_lottery_giveaway,synthetic,uz_latn,T0437,g00399,5,0.2,0,validation
+2717,siz tanlangansiz! samsung smartfonini <NUM> % chegirma bilan olish imkoniyati. faqat bugun: <URL>,1,prize_lottery_giveaway,synthetic,uz_latn,T0637,g00567,2,0.5,0,validation
+2722,soliq qomitasi: <NUM> -yil uchun mol-mulk soligini tolash muddati <NUM> -dekabrgacha. batafsil: <URL>,0,,synthetic,uz_latn,T0889,g00780,3,0.333333,0,validation
+2729,uzpost: vasha mejdunarodnaya posilka ojidaet oplati poshlini <NUM> sum. oplatit: <URL>,1,parcel_customs_fee,synthetic,ru_cyrl,T0921,g00805,3,0.333333,0,validation
+2753,"zdravstvuyte, dokumenti mojno privezti segodnya do <TIME> .",0,,synthetic,ru_cyrl,T1046,g00895,1,1.0,0,validation
+2765,congratulations! you have been selected for a free macbook air giveaway! confirm here: <URL>,1,prize_lottery_giveaway,synthetic,en,T0468,g00424,2,0.5,0,validation
+2774,"aka, toshkentga qachon kelasiz? vokzalda kutib olaman.",0,,synthetic,uz_latn,T1053,g00740,3,0.333333,0,validation
+2775,alpha education: nabor na kursi programmirovaniya python! skidka <NUM> % do kontsa mesyatsa. zapis: <PHONE> .,0,,synthetic,ru_cyrl,T1054,g00900,1,1.0,0,validation
+2778,"assalomu alaykum, kechagi uchrashuvga kela olmadim, uzr.",0,,synthetic,uz_latn,T1055,g00901,1,1.0,0,validation
+2787,elektr tarmoqlari: qarzdorlik <NUM> som. <NUM> soatdan keyin elektr energiyasi ochiriladi. hoziroq tolang: <URL>,1,utility_debt_fake,synthetic,uz_latn,T0500,g00452,3,0.333333,0,validation
+2800,"zdravstvuyte, v subbotu sobranie v <TIME> v auditorii b253, yavka obyazatelna. spasibo!",0,,synthetic,ru_cyrl,T1057,g00903,1,1.0,0,validation
+2801,"usdt razdacha! poluchi <NUM> usdt besplatno, podklyuchi koshelyok: <URL>",1,investment_crypto_betting,synthetic,ru_cyrl,T0477,g00431,4,0.25,0,validation
+2804,hurmatli mehmon! boburning tugilgan kuniga taklif. taklifnomani korish uchun ilovani ornating: <URL>,1,malware_apk,synthetic,uz_latn,T1059,g00905,1,1.0,0,validation
+2809,hurmatli talaba! <NUM> -dekabr kuni soat <TIME> da c310-xonada yigilish boladi. qatnashish majburiy.,0,,synthetic,uz_latn,T0892,g00781,3,0.333333,0,validation
+2810,tabriklaymiz! telefon raqamingiz xalqaro lotereyada <NUM> $ yutdi. pulni olish uchun komissiya <NUM> som: <USER>,1,prize_lottery_giveaway,synthetic,uz_latn,T0437,g00399,5,0.2,0,validation
+2813,hurmatli talaba! <NUM> -dekabr kuni soat <TIME> da c295-xonada yigilish boladi. qatnashish majburiy.,0,,synthetic,uz_latn,T0892,g00781,3,0.333333,0,validation
+2814,"akajon, shartnoma loyihasini pochtangizga yubordim, korib chiqing.",0,,synthetic,uz_latn,T1060,g00906,1,1.0,0,validation
+2824,"zarabotok v tiktok i instagram: layki i kommentarii, <NUM> sum v den. pishi v ls <USER>",1,job_scam,synthetic,ru_cyrl,T0679,g00605,3,0.333333,0,validation
+2832,siz qongiroq qilmoqchi bolgan raqam/nabranniy ranee nomer <PHONE> hozir mavjud/dostupen dlya zvonka.,0,,synthetic,mixed_uz_ru,T0406,g00055,56,0.017857,0,validation
+2844,"bro, ya otpravil otchyot, posmotri kogda budet vremya. do vstrechi!",0,,synthetic,ru_cyrl,T1065,g00910,1,1.0,0,validation
+2852,"zdravstvuyte, ya doexal normalno, seychas na pare, vecherom pozvonyu.",0,,synthetic,ru_cyrl,T1067,g00295,4,0.25,0,validation
+2860,"dostim, toshkentga qachon kelasiz? vokzalda kutib olaman. xabar bering.",0,,synthetic,uz_latn,T1069,g00740,3,0.333333,0,validation
+2888,"assalomu alaykum! qizim raqs tanlovida qatnashyapti, iltimos shu havola orqali ovoz bering: <URL>",1,vote_link,synthetic,uz_latn,T1075,g00914,1,1.0,0,validation
+2904,oxfordshire: nabor na kursi ielts! skidka <NUM> % do kontsa mesyatsa. zapis: <PHONE> .,0,,synthetic,ru_cyrl,T1076,g00915,1,1.0,0,validation
+2915,"bro, im outside, can you open the door?",0,,synthetic,en,T1078,g00916,1,1.0,0,validation
+2920,emaktab: sherzod bugun ona tili fanidan <NUM> baho oldi.,0,,synthetic,uz_latn,T1013,g00873,2,0.5,0,validation
+2942,"assalomu alaykum! qizim qoshiq aytish tanlovida qatnashyapti, iltimos shu havola orqali ovoz bering: <URL>",1,vote_link,synthetic,uz_latn,T1084,g00922,1,1.0,0,validation
+2948,tolash uchun invoys: <NUM> . schyot na oplatu. batafsil: <URL>,0,,synthetic,mixed_uz_ru,T0575,g00515,3,0.333333,0,validation
+2960,reminder: your appointment is on thursday at <TIME> . reply c to confirm or call <PHONE> .,0,,synthetic,en,T0657,g00586,2,0.5,0,validation
+2967,"bro, running <NUM> minutes late, sorry!",0,,synthetic,en,T1091,g00818,3,0.333333,0,validation
+2972,xalq banki security alert: suspicious transfer of <NUM> uzs detected. cancel here: <URL>,1,bank_phishing,synthetic,en,T0643,g00573,3,0.333333,0,validation
+2975,oxfordshire: nabor na kursi graficheskogo dizayna! skidka <NUM> % do kontsa mesyatsa. zapis: <PHONE> .,0,,synthetic,ru_cyrl,T1092,g00928,1,1.0,0,validation
+2979,"vipolnen vxod v vash akkaunt v <TIME> , <DATE> s ustroystva samsung galaxy a54 v prilojenii click. esli eto ne vi, obratites v koll-tsentr <PHONE>",0,,synthetic,ru_cyrl,T1093,g00929,1,1.0,0,validation
+2983,korzinka: dorogoy klient! skidki do - <NUM> % na smartfoni do voskresenya. podrobnee: <URL>,0,,synthetic,ru_cyrl,T0592,g00530,2,0.5,0,validation
+2986,vodokanal: <DATE> v sergeliyskom rayone vozmojno vremennoe otklyuchenie vodi v svyazi s remontnimi rabotami.,0,,synthetic,ru_cyrl,T1096,g00534,2,0.5,0,validation
+2993,srochno! vi viigrali v zakritom rozigrishe yandeks plyus - <NUM> sum na kartu! oplatite komissiyu <NUM> sum dlya vivoda.,1,prize_lottery_giveaway,synthetic,ru_cyrl,T0168,g00163,2,0.5,0,validation
+2998,yandeks go: voditel naznachen. chyorniy chevrolet tracker <NUM> x <NUM> ed. podedet cherez <NUM> min.,0,,synthetic,ru_cyrl,T1098,g00933,1,1.0,0,validation
+3000,"chuvak, zaedu k tebe posle raboti, nujno zabrat dokumenti. otpishis kak smojesh.",0,,synthetic,ru_cyrl,T1099,g00934,1,1.0,0,validation
