@@ -8,19 +8,23 @@
 credentials*
 
 # --- Data with personal information -----------------------------------------
-# Raw collected messages stay on the team's machines only (names, phones, cards).
+# Raw messages (names, phone and card numbers) stay on the team's machines.
+# The public copy in data/v2 has text_norm only.
 data/raw/
 temp/
 *.xlsx
 ~$*
-# Prototype files that contain message text are withheld until the anonymized
-# dataset versions are published (see prototypes/README.md).
+# Files below repeat text_raw; text-free copies are models/results/test_scores.csv
+# and experiments/results/cnn_test_errors.csv.
+models/data/
+models/results/test_predictions.csv
+models/results/test_result.csv
+models/results/*/test_predictions.csv
 prototypes/malika_scam_detector_v1/data/*.csv
 prototypes/malika_scam_detector_v1/results/**/test_predictions.csv
 prototypes/malika_scam_detector_v1/results/test_predictions.csv
 
-# Trained model files are NOT ignored on purpose: the demo loads saved weights
-# and they are submitted together with the code.
+# Trained model files are committed on purpose: the demo loads them.
 
 # --- Python -------------------------------------------------------------------
 .venv/
@@ -29,6 +33,7 @@ __pycache__/
 *.py[cod]
 .pytest_cache/
 *.egg-info/
+.artifacts/
 
 # --- IDE / build / OS --------------------------------------------------------
 .idea/
