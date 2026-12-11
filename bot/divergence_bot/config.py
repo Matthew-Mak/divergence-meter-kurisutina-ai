@@ -1,7 +1,3 @@
-"""Settings from environment variables, with an optional bot/.env file.
-
-Real environment variables win over the .env file. The token is never printed.
-"""
 from __future__ import annotations
 
 import os
@@ -10,10 +6,11 @@ from pathlib import Path
 
 BOT_DIR = Path(__file__).resolve().parents[1]
 REPO_ROOT = BOT_DIR.parent
-DEFAULT_PROTOTYPE_DIR = REPO_ROOT / "prototypes" / "malika_scam_detector_v1"
-DEFAULT_THRESHOLDS = BOT_DIR / "thresholds" / "prototype_v1.json"
+DEFAULT_MODELS_DIR = REPO_ROOT / "models"
+DEFAULT_NORMALIZER = REPO_ROOT / "preprocessing" / "normalize.py"
+DEFAULT_THRESHOLDS = BOT_DIR / "thresholds" / "final.json"
 
-BACKENDS = ("prototype_v1", "mock")
+BACKENDS = ("final", "mock")
 
 
 class ConfigError(Exception):
@@ -26,7 +23,7 @@ def _load_dotenv() -> None:
         return
     try:
         from dotenv import load_dotenv
-    except ImportError:  # python-dotenv is in requirements, but stay usable without it
+    except ImportError:
         return
     load_dotenv(env_file, override=False)
 
@@ -35,7 +32,8 @@ def _load_dotenv() -> None:
 class Settings:
     token: str
     backend: str
-    prototype_dir: Path
+    models_dir: Path
+    normalizer: Path
     thresholds_file: Path
     max_chars: int
     predict_timeout: float
@@ -44,12 +42,15 @@ class Settings:
     def from_env(cls, require_token: bool = True) -> "Settings":
         _load_dotenv()
         token = os.environ.get("BOT_TOKEN", "").strip()
-        if require_token and (not token or token.startswith("put-your")):
+        if require_token and (not token or token.startswith("put-")):
             raise ConfigError(
                 "BOT_TOKEN is not set. Copy bot/.env.example to bot/.env and put the token "
                 "from @BotFather there, or export BOT_TOKEN in your shell."
             )
-        backend = os.environ.get("MODEL_BACKEND", "prototype_v1").strip()
+        backend = os.environ.get("MODEL_BACKEND", "final").strip()
+        if backend == "prototype_v1":
+            raise ConfigError("MODEL_BACKEND=prototype_v1 was the stage-1 model and is gone. "
+                              "Set MODEL_BACKEND=final in bot/.env (or delete the line).")
         if backend not in BACKENDS:
             raise ConfigError(f"MODEL_BACKEND must be one of {BACKENDS}, got {backend!r}")
         try:
@@ -57,14 +58,15 @@ class Settings:
             timeout = float(os.environ.get("PREDICT_TIMEOUT_SECONDS", "10"))
         except ValueError as exc:
             raise ConfigError(f"Bad numeric setting: {exc}") from None
-        if not 1 <= max_chars <= 4096:  # 4096 is Telegram's own message limit
-            raise ConfigError("MAX_CHARS must be between 1 and 4096")
+        if not 1 <= max_chars <= 4096:
+            raise ConfigError("MAX_CHARS must be between 1 and 4096 (Telegram's limit)")
         if timeout <= 0:
             raise ConfigError("PREDICT_TIMEOUT_SECONDS must be positive")
         return cls(
             token=token,
             backend=backend,
-            prototype_dir=Path(os.environ.get("PROTOTYPE_DIR", DEFAULT_PROTOTYPE_DIR)),
+            models_dir=Path(os.environ.get("MODELS_DIR", DEFAULT_MODELS_DIR)),
+            normalizer=Path(os.environ.get("NORMALIZER_PATH", DEFAULT_NORMALIZER)),
             thresholds_file=Path(os.environ.get("THRESHOLDS_FILE", DEFAULT_THRESHOLDS)),
             max_chars=max_chars,
             predict_timeout=timeout,

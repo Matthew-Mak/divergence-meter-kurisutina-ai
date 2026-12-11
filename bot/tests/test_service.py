@@ -46,9 +46,10 @@ def test_scam_reply_has_score_verdict_and_escaped_words():
     assert "MOCK" not in reply
 
 
-def test_safe_reply_carries_disclaimer():
-    reply = run(FakePredictor(ok(0.05, ())), "Salom")
+def test_safe_reply_carries_disclaimer_and_no_key_words():
+    reply = run(FakePredictor(ok(0.05, ("salom",))), "Salom")
     assert "SAFE" in reply and "not a guarantee" in reply
+    assert "Key words" not in reply
 
 
 def test_model_error_gives_no_verdict():

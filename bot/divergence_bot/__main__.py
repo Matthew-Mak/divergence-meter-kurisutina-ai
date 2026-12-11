@@ -1,4 +1,3 @@
-"""Entry point: `python -m divergence_bot` (run from the bot/ folder)."""
 from __future__ import annotations
 
 import logging
@@ -30,7 +29,6 @@ def main() -> int:
     try:
         predictor = build_predictor(settings)
     except PredictorError as exc:
-        # No fake "safe" answers: without a working model the bot does not start.
         log.error("Model could not be loaded: %s", exc)
         return 3
 

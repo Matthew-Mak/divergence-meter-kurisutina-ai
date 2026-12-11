@@ -1,4 +1,3 @@
-"""Telegram wiring (python-telegram-bot, long polling)."""
 from __future__ import annotations
 
 import logging
@@ -43,10 +42,10 @@ def build_application(settings: Settings, predictor: Predictor) -> Application:
         await update.effective_message.reply_text(replies.NOT_TEXT)
 
     async def on_error(update: object, context: ContextTypes.DEFAULT_TYPE) -> None:
-        # Log only the error type: tracebacks from handlers could include message text.
+        # Only the type: a traceback could contain the message text.
         log.error("handler error: %s", type(context.error).__name__)
 
-    only_new = filters.UpdateType.MESSAGE  # ignore edited messages and channel posts
+    only_new = filters.UpdateType.MESSAGE
     app.add_handler(CommandHandler("start", on_start, filters=only_new))
     app.add_handler(CommandHandler("help", on_help, filters=only_new))
     app.add_handler(CommandHandler("about", on_about, filters=only_new))

@@ -1,4 +1,4 @@
-"""All user-facing texts. Replies use Telegram HTML; every dynamic value is escaped."""
+# Replies are Telegram HTML: every dynamic value must go through escape().
 from __future__ import annotations
 
 from html import escape
@@ -46,18 +46,20 @@ def about(predictor: Predictor) -> str:
     return (
         f"<b>Model:</b> {escape(predictor.description)}\n"
         f"<b>ID:</b> <code>{escape(predictor.model_id)}</code>\n\n"
-        "<b>Limitations:</b> research prototype trained on a small dataset (1,000 messages, "
-        "604 unique). Results measured on its test split do not guarantee accuracy on new "
-        "messages. Key words come from the word-level part of the model only."
+        "<b>Limitations:</b> trained on 3,000 messages (1,000 collected, 2,000 synthetic "
+        "template-based). Test F1 was 0.959 overall and 0.935 on collected messages; "
+        "real-world accuracy can be lower. Key words show which words, when removed, "
+        "lower the score the most."
     )
 
 
 def prediction(p: Prediction) -> str:
-    words = ", ".join(f"<code>{escape(w)}</code>" for w in p.top_words) or "-"
+    words = ", ".join(f"<code>{escape(w)}</code>" for w in p.top_words)
+    key_words = f"<b>Key words:</b> {words}\n" if words and p.verdict != SAFE else ""
     text = (
         f"<b>Divergence:</b> <code>{p.score:.6f}</code>\n"
         f"<b>Verdict:</b> {VERDICT_LABEL[p.verdict]}\n"
-        f"<b>Key words:</b> {words}\n\n"
+        f"{key_words}\n"
         f"{DISCLAIMER}"
     )
     return (MOCK_BANNER if p.mock else "") + text

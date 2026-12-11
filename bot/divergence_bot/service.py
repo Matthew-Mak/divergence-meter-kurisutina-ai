@@ -1,4 +1,3 @@
-"""Telegram-independent core: text in, reply text out. Easy to unit-test."""
 from __future__ import annotations
 
 import asyncio
@@ -14,7 +13,7 @@ log = logging.getLogger("divergence_bot")
 
 async def analyze(text: str | None, predictor: Predictor, max_chars: int,
                   timeout: float) -> str:
-    """Return the reply for one message. Never logs the message content."""
+    # Never log the message text itself: only its length and the verdict.
     problem = check_text(text, max_chars)
     if problem is not None:
         log.info("rejected input: %s", problem.value)
@@ -30,9 +29,9 @@ async def analyze(text: str | None, predictor: Predictor, max_chars: int,
         log.info("rejected input: empty after normalization")
         return replies.NOTHING_AFTER_NORMALIZATION
     except PredictorError as exc:
-        log.error("model error: %s", exc)  # exception text never contains the message
+        log.error("model error: %s", exc)
         return replies.MODEL_ERROR
-    except Exception as exc:  # unexpected: still no verdict, still no message content
+    except Exception as exc:
         log.error("unexpected error: %s", type(exc).__name__)
         return replies.MODEL_ERROR
 

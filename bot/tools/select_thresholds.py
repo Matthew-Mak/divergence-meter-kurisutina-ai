@@ -1,66 +1,74 @@
-"""Derive the bot's verdict thresholds from VALIDATION results only.
+"""Pick the bot's verdict thresholds for the final model from VALIDATION data only.
 
-scam threshold       = the ensemble threshold already selected on validation
-                       (checkpoints/ensemble.json).
-suspicious threshold = the highest threshold below the scam threshold at which
-                       validation recall is 1.0 for the same ensemble weights,
-                       i.e. no validation scam would be labelled "safe".
+scam       = the model's frozen threshold (models/results/thresholds/selected_thresholds.json)
+suspicious = the highest threshold below `scam` (step 0.01) where validation recall reaches
+             TARGET_RECALL, so the "safe" band misses as few validation scams as possible.
 
-Usage (from bot/):  python tools/select_thresholds.py [PROTOTYPE_DIR] [OUTPUT_JSON]
-Test and holdout data are never read here.
+Usage (from bot/):  python tools/select_thresholds.py
 """
 from __future__ import annotations
 
-import csv
 import hashlib
 import json
-import math
 import sys
 from pathlib import Path
 
+import numpy as np
+import pandas as pd
+
 BOT_DIR = Path(__file__).resolve().parents[1]
-DEFAULT_ROOT = BOT_DIR.parent / "prototypes" / "malika_scam_detector_v1"
-DEFAULT_OUT = BOT_DIR / "thresholds" / "prototype_v1.json"
+REPO = BOT_DIR.parent
+MODELS = REPO / "models"
+VALIDATION = REPO / "data" / "v2" / "validation.csv"
+OUT = BOT_DIR / "thresholds" / "final.json"
+TARGET_RECALL = 0.98
+
+sys.path.insert(0, str(MODELS))
+import joblib  # noqa: E402
+from src.model import TextModel  # noqa: E402
 
 
-def select(root: Path) -> dict:
-    spec = json.loads((root / "checkpoints" / "ensemble.json").read_text(encoding="utf-8"))
-    search_path = root / "results" / "ensemble" / "validation_search.csv"
-    weight = round(float(spec["weights"]["word_tfidf_lr"]), 2)
-    scam = float(spec["threshold"])
-
-    with search_path.open(encoding="utf-8") as f:
-        rows = [r for r in csv.DictReader(f) if math.isclose(float(r["word_weight"]), weight)]
-    below = sorted((r for r in rows if float(r["threshold"]) < scam),
-                   key=lambda r: float(r["threshold"]))
-    full_recall = [r for r in below if float(r["recall"]) == 1.0]
-    if not full_recall:
-        raise SystemExit("No threshold below the scam threshold reaches validation recall 1.0")
-    chosen = full_recall[-1]
-
-    return {
-        "model_id": "prototype_v1_word_char_ensemble",
-        "scam_threshold": scam,
-        "suspicious_threshold": float(chosen["threshold"]),
-        "rule": ("suspicious = highest threshold < scam threshold with validation recall 1.0 "
-                 f"(word weight {weight}); scam = ensemble.json threshold"),
-        "source": "prototypes/malika_scam_detector_v1/results/ensemble/validation_search.csv",
-        "source_sha256": hashlib.sha256(search_path.read_bytes()).hexdigest(),
-        "validation_at_suspicious_threshold": {
-            key: int(chosen[key]) for key in
-            ("true_negatives", "false_positives", "false_negatives", "true_positives")
-        },
-        "note": ("Validation has only 100 messages (40 scam); these cut-offs are for the v1 "
-                 "prototype and must be re-derived for the final model bundle."),
-    }
+def counts(labels, scores, threshold):
+    predicted = scores >= threshold
+    return {"true_positives": int((predicted & (labels == 1)).sum()),
+            "false_negatives": int((~predicted & (labels == 1)).sum()),
+            "false_positives": int((predicted & (labels == 0)).sum()),
+            "true_negatives": int((~predicted & (labels == 0)).sum())}
 
 
 def main() -> None:
-    root = Path(sys.argv[1]) if len(sys.argv) > 1 else DEFAULT_ROOT
-    out = Path(sys.argv[2]) if len(sys.argv) > 2 else DEFAULT_OUT
-    result = select(root)
-    out.parent.mkdir(parents=True, exist_ok=True)
-    out.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    name = json.loads((MODELS / "checkpoints" / "ensemble.json").read_text(encoding="utf-8"))["selected_model"]
+    selection = json.loads((MODELS / "results" / "thresholds" / "selected_thresholds.json").read_text(encoding="utf-8"))
+    scam = float(selection["models"][name]["threshold"])
+    checkpoint = MODELS / "checkpoints" / f"{name}.joblib"
+    model = TextModel.from_bundle(joblib.load(checkpoint), "cpu")
+
+    validation = pd.read_csv(VALIDATION, dtype=str, keep_default_na=False)
+    labels = validation.label.astype(int).to_numpy()
+    scores = model.probabilities(model.features(validation.text_norm.tolist()))
+
+    grid = [round(t, 2) for t in np.arange(0.01, scam, 0.01)]
+    table = []
+    for t in grid:
+        c = counts(labels, scores, t)
+        table.append((t, c["true_positives"] / labels.sum(), c))
+    reaching = [t for t, recall, _ in table if recall >= TARGET_RECALL]
+    if not reaching:
+        raise SystemExit(f"No threshold below {scam} reaches validation recall {TARGET_RECALL}")
+    suspicious = max(reaching)
+
+    result = {
+        "model": name,
+        "checkpoint_sha256": hashlib.sha256(checkpoint.read_bytes()).hexdigest(),
+        "scam_threshold": scam,
+        "suspicious_threshold": suspicious,
+        "rule": f"suspicious = highest threshold < scam with validation recall >= {TARGET_RECALL}",
+        "validation_rows": int(len(labels)),
+        "validation_at_scam": counts(labels, scores, scam),
+        "validation_at_suspicious": counts(labels, scores, suspicious),
+    }
+    OUT.parent.mkdir(parents=True, exist_ok=True)
+    OUT.write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print(json.dumps(result, indent=2))
 
 
