@@ -1,4 +1,4 @@
-# --- Secrets ---------------------------------------------------------------
+# Secrets
 .env
 .env.*
 !.env.example
@@ -7,7 +7,7 @@
 *.key
 credentials*
 
-# --- Data with personal information -----------------------------------------
+# Data with personal information
 # Raw messages (names, phone and card numbers) stay on the team's machines.
 # The public copy in data/v2 has text_norm only.
 data/raw/
@@ -26,7 +26,7 @@ prototypes/malika_scam_detector_v1/results/test_predictions.csv
 
 # Trained model files are committed on purpose: the demo loads them.
 
-# --- Python -------------------------------------------------------------------
+# Python
 .venv/
 venv/
 __pycache__/
@@ -35,7 +35,7 @@ __pycache__/
 *.egg-info/
 .artifacts/
 
-# --- IDE / build / OS --------------------------------------------------------
+# IDE / build / OS
 .idea/
 *.iml
 .vscode/
