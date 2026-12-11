@@ -14,14 +14,10 @@ checkpoints/*
 !checkpoints/*.pt
 !checkpoints/*.joblib
 !checkpoints/ensemble.json
-Sanjar_dataset/
 ~$*
 *.tmp
 *.temp
 *.log
-.aws/
-.codex/
-.agents/
 *.pem
 *.key
 credentials*

@@ -2,150 +2,156 @@
 
 Team **KURISUTINA**, Artificial Intelligence [202602-SOC4040], INHA University in Tashkent, Fall 2026.
 
-People in Uzbekistan get fake bank alerts, fake prizes, fake job offers and phishing links by SMS
-and Telegram, written in Uzbek Latin (several spellings), Russian and English, often mixed and
-with look-alike characters (`Cl1ck`). English-only spam filters handle them poorly. Divergence Meter
-is a Telegram bot. You forward it a message and it answers with a score from 0 to 1, a verdict
-(**safe / suspicious / scam**) and the words that influenced the decision. The dataset, cleaning
-pipeline and models are built by the team.
-
-> **Status: prototype stage.** The bot runs on the v1 prototype model. Its results come from a small,
-> already-inspected test split and are **not** a guarantee on new messages. See
-> [report/prototype_report.md](report/prototype_report.md) for the current state and the plan.
+People in Uzbekistan get fake bank alerts, fake prizes, fake job offers and phishing links by SMS and
+Telegram. The messages are written in Uzbek Latin (several spellings), Russian and English, often
+mixed and with look-alike characters (`Cl1ck`), so English-only spam filters miss them.
+**Divergence Meter** is a Telegram bot that runs on a laptop. You forward it a message and it answers
+with a score from 0 to 1, a verdict (**safe / suspicious / scam**) and the words that pushed the score up.
+The dataset, cleaning pipeline, models and bot were built by the team.
 
 ## Team
 
-| Member | ID | Responsibility |
+| Member | ID | Part of the project |
 | --- | --- | --- |
-| Matvey Makovetskiy (leader) | U2310152 | Coordination, Telegram bot and integration, repository, README, submission |
-| Damir Ismailov | U2310104 | Data collection and labeling, guidelines, dataset documentation and privacy |
-| Takhir Kasimov | U2310135 | Normalization pipeline, grouped split, baseline, evaluation protocol |
-| Malika Biynazova | U2310058 | Neural models, training, hyperparameters, inference bundle, error analysis |
+| Matvey Makovetskiy (leader) | U2310152 | Coordination, Telegram bot and model integration, repository, README |
+| Damir Ismailov | U2310104 | Data collection and labeling, labeling guidelines, dataset documentation |
+| Takhir Kasimov | U2310135 | `normalize()` pipeline, similarity grouping and grouped split |
+| Malika Biynazova | U2310058 | Five models (LR, MLP, CNN, LSTM variant), training, threshold and model selection, evaluation |
+
+The team coordinated and exchanged files through a Telegram group; the team leader merged everyone's
+work into this repository and made the commits. Each member presents and answers for their own part.
 
 ## How it works
 
 ```
-Telegram user
-     │  message text
-     ▼
-bot/ (python-telegram-bot, runs locally, long polling)
-     │  input checks: empty / emoji only / too long / photo → explained, never sent to model
-     ▼
-predict(text)  ──►  normalize v1  ──►  word TF-IDF + LR (×0.8)  ┐
-                                  └─►  char TF-IDF + MLP (×0.2) ┴─► score ──► verdict
-     │                                                     safe < 0.21 ≤ suspicious < 0.54 ≤ scam
-     ▼
-reply: Divergence 0.734512 · verdict · key words (from the word-LR part)
+ message ──► normalize() v2 ──► Character CNN ──► score ──► verdict ──► Telegram reply
+ (Telegram)  preprocessing/     models/checkpoints/           safe       score, verdict,
+             mask phones, cards, char_cnn.joblib       < 0.35 ≤ suspicious < 0.50 ≤ scam
+             links, numbers; unify                            key words = tokens whose removal
+             Uzbek spellings; fix Cl1ck                       lowers the score most
 ```
 
-The model files are loaded **once at start-up** from `prototypes/malika_scam_detector_v1/checkpoints/`
-and checked against the SHA-256 hashes in `ensemble.json`. If they are missing or do not match,
-the bot does not start, so it never gives a made-up "safe". Both thresholds were chosen on
-validation data: the scam threshold by the prototype, the suspicious threshold by
-[`bot/tools/select_thresholds.py`](bot/tools/select_thresholds.py).
+1. **Data** (`data/`): 3,000 labeled messages (1,000 collected by the team, 2,000 synthetic from
+   templates), 18 scam types, hard legit cases (OTP codes, bank notifications, delivery, ads).
+2. **Cleaning** (`preprocessing/`): 9-step `normalize()`. Messages are grouped by similarity
+   *before* splitting so near-duplicates never end up in both train and test.
+3. **Models** (`models/`): majority baseline, word and char TF-IDF + logistic regression, char TF-IDF + MLP,
+   character CNN, sentence-state LSTM, and an LR+MLP ensemble. All trained by the team, and all
+   choices made on validation.
+4. **Bot** (`bot/`): loads the selected model once from saved files, never retrains, works offline
+   except for the Telegram connection.
+
+## Results (same 450-message test set for every row)
+
+| Model | Val F1 | Test accuracy | Test F1 (scam) |
+| --- | ---: | ---: | ---: |
+| Majority class | 0.000 | 0.600 | 0.000 |
+| Word TF-IDF + LR | 0.931 | 0.969 | 0.961 |
+| Char TF-IDF + MLP | 0.914 | 0.949 | 0.934 |
+| Sentence-state LSTM | 0.867 | 0.931 | 0.912 |
+| LR + MLP ensemble | 0.940 | 0.967 | 0.959 |
+| **Character CNN (selected)** | **0.942** | 0.967 | 0.959 |
+
+The CNN was chosen because it has the best **validation** F1. On test it is tied with logistic
+regression (3 messages out of 450). On collected (non-synthetic) test messages its F1 is 0.935.
+The architecture search, preprocessing ablation, data-version comparison and error analysis are in
+[experiments/README.md](experiments/README.md).
 
 ## Repository layout
 
 | Path | Contents |
 | --- | --- |
-| [`bot/`](bot/) | Telegram bot: `divergence_bot/` package, tests, threshold tool |
-| [`prototypes/`](prototypes/) | First versions from each member, kept unchanged as evidence ([README](prototypes/README.md)) |
-| [`report/`](report/) | Prototype report and plan; final report and slides later |
-| `data/` | Anonymized dataset versions (to be added; raw data is never committed) |
-| `preprocessing/` | Unified versioned `normalize()` (planned, TZ T1) |
-| `models/` | Final training code and model bundle (planned, TZ ML2) |
-| `experiments/` | Experiment log and comparison tables (planned) |
+| [`bot/`](bot/) | Telegram bot (`divergence_bot/`), its tests and the threshold tool |
+| [`data/`](data/dataset_card.md) | public dataset v2 (`text_norm` only), dataset card, labeling guidelines |
+| [`preprocessing/`](preprocessing/README.md) | `normalize.py` with before/after examples |
+| [`models/`](models/README.md) | training, selection, evaluation code, checkpoints, results, plots |
+| [`experiments/`](experiments/README.md) | baseline, ablation, data versions, error analysis |
+| [`tests/`](tests/) | normalization and split tests |
+| [`report/`](report/final_results.md) | final results summary |
+| [`prototypes/`](prototypes/README.md) | stage-1 versions from each member, kept as evidence |
 
-## Run the bot
+## Run the demo
 
-Requirements: Python 3.10+ (tested on 3.14), about 1 GB free disk space for PyTorch, a bot token
-from [@BotFather](https://t.me/BotFather).
+You need Python 3.10–3.14 (tested on 3.14; 3.15 pre-releases break pip and PyTorch), about 1 GB of disk space for PyTorch (CPU build), and a bot token from [@BotFather](https://t.me/BotFather).
 
-**1. Create a virtual environment and install dependencies** (from the repository root)
+**1. Install** (from the repository root)
 
 Windows (PowerShell):
 ```powershell
-py -3 -m venv .venv
+py -3.14 -m venv .venv     # or -3.12 / -3.11 / -3.10, check with: py -0
 .\.venv\Scripts\python.exe -m pip install --index-url https://download.pytorch.org/whl/cpu torch
-.\.venv\Scripts\python.exe -m pip install -r bot\requirements.txt
-```
-
-Windows (Git Bash):
-```bash
-py -3 -m venv .venv
-.venv/Scripts/python.exe -m pip install --index-url https://download.pytorch.org/whl/cpu torch
-.venv/Scripts/python.exe -m pip install -r bot/requirements.txt
+.\.venv\Scripts\python.exe -m pip install -r requirements.txt
 ```
 
 macOS / Linux:
 ```bash
 python3 -m venv .venv
-.venv/bin/python -m pip install torch          # on Linux add: --index-url https://download.pytorch.org/whl/cpu
-.venv/bin/python -m pip install -r bot/requirements.txt
+.venv/bin/python -m pip install torch       # Linux: add --index-url https://download.pytorch.org/whl/cpu
+.venv/bin/python -m pip install -r requirements.txt
 ```
 
-The first line installs the CPU-only PyTorch build, which is much smaller. The bot does not need a GPU.
+**2. Token.** Copy `bot/.env.example` to `bot/.env` and set `BOT_TOKEN=...`. The `bot/.env` file is git-ignored.
 
-**2. Set the token.** Copy `bot/.env.example` to `bot/.env` and set `BOT_TOKEN=...`.
-`bot/.env` is git-ignored. A `BOT_TOKEN` environment variable also works and takes priority.
-
-**3. Start** (from the `bot/` folder):
-
+**3. Start** (from `bot/`):
 ```bash
 cd bot
 ../.venv/Scripts/python.exe -m divergence_bot     # Windows
 ../.venv/bin/python -m divergence_bot             # macOS / Linux
 ```
+Wait for `Model ready: char_cnn (selected on validation) ...` and `Bot started`. Then send `/start`
+to the bot in Telegram. Stop with `Ctrl+C`.
 
-Wait for `Model ready: ...` and `Bot started`, then open the bot in Telegram and send `/start`.
-Stop with `Ctrl+C`. The model is loaded from saved files, nothing is retrained.
+Commands: `/start`, `/help`, `/about` (model and limitations). Any text message is analysed.
+Photos, voice, stickers, empty or emoji-only text and messages over 2,000 characters get a clear
+explanation instead of a verdict. If the model files are missing or changed (SHA-256 check), the bot
+refuses to start rather than answering "safe".
 
-| Setting (`bot/.env`) | Default | Meaning |
-| --- | --- | --- |
-| `BOT_TOKEN` | – | Telegram token (required) |
-| `MODEL_BACKEND` | `prototype_v1` | `prototype_v1` = saved model; `mock` = random stub for development, every reply marked **MOCK**. Never use it in the demo |
-| `MAX_CHARS` | `2000` | Longer messages are rejected with an explanation |
-| `PREDICT_TIMEOUT_SECONDS` | `10` | No verdict is given if the model takes longer |
+**Try:**
+- `Tabriklaymiz! Siz 10 000 000 so'm yutib oldingiz. Karta raqamingizni yuboring: http://bonus-uz.site`: scam
+- `Tasdiqlash kodi: 482913. Kodni hech kimga bermang.`: safe
 
-**Bot commands:** `/start`, `/help`, `/about` (model and limitations). Any text message is analysed.
-
-**Privacy:** messages are processed locally and are not stored. Only the verdict, length and
-latency are logged, never the text or the user. Links in messages are never opened, and replies
-escape all Telegram markup.
+The model is also available from the command line:
+```bash
+cd models && ../.venv/Scripts/python.exe main.py --mode predict --text "Kartangiz bloklandi!"
+```
 
 ## Tests
 
 ```bash
-cd bot
-../.venv/Scripts/python.exe -m pytest -q          # Windows (../.venv/bin/python on macOS/Linux)
+.venv/Scripts/python.exe -m pytest -q tests bot/tests          # normalization, split, bot (73 tests)
+cd models && ../.venv/Scripts/python.exe -m unittest discover -s tests   # training and results checks
 ```
 
-38 tests: the verdict contract, input edge cases, escaping, "no verdict on model error or timeout",
-"message text is never logged", and integration with the real checkpoints (UZ/RU/EN examples,
-refusal to load tampered or missing weights). Integration tests are skipped if PyTorch is not installed.
+On a fresh clone, run `models/main.py --mode prepare` once before the model tests. Checks that compare
+the frozen results with the full private dataset are skipped automatically.
 
 ## Data and privacy
 
-Raw collected messages contain names and phone numbers and are **never committed**. They are
-excluded by `.gitignore` (`data/raw/`, `*.xlsx`, `temp/`). Only anonymized versions are published.
-Dataset versions, sources and the share of synthetic rows are documented in
-[prototypes/README.md](prototypes/README.md#3-dataset-damir-withheld-until-anonymized).
+Raw messages contain real names, phone numbers and card numbers. They stay on the team's machines
+(`data/raw/`, git-ignored) and are never committed. The public dataset has only the normalized text,
+where phones, cards, links and numbers are masked. The bot does not store or log message text and
+never opens links.
 
 ## Reuse disclosure
 
 | What | Where | How it is used |
 | --- | --- | --- |
-| scikit-learn | prototype models | TF-IDF features and logistic regression |
-| PyTorch | prototype models | layers and training loop of MLP, CNN, LSTM variant (architectures written by the team) |
+| scikit-learn | `models/` | TF-IDF features and logistic regression |
+| PyTorch | `models/` | layers and optimizer; MLP, CNN and LSTM-variant architectures and training loops are the team's |
 | python-telegram-bot | `bot/` | Telegram API client |
-| Claude (AI assistant) | dataset v2, `bot/`, docs | generation of the synthetic rows 1,001–3,000 of dataset v2 (as recorded in that file); help with writing the bot code and documentation |
+| pandas, NumPy, matplotlib, python-docx | everywhere | data handling, plots, Word report |
+| AI assistant | `data/`, code, docs | the 2,000 synthetic dataset rows were generated with an AI assistant from the team's templates; it also helped with parts of the code and documentation |
 
-No external pretrained models or external datasets are used.
+No pretrained models and no external datasets are used.
 
-## Open decisions
+## Limitations and next steps
 
-- **Uzbek Cyrillic:** transliterate to Latin or declare out of scope. Not decided yet. The dataset
-  has only 3 such messages.
-- **Final dataset:** how synthetic v2 rows are used (train only? separate experiment?) and the size
-  of the independent holdout.
-- **Final deadline** and checkpoint dates.
+- Two thirds of the data is synthetic. The collected-message test F1 (0.935) is the honest estimate,
+  and real-world accuracy may be lower.
+- English scams (29 in total) and Uzbek Cyrillic (3) are rare. Uzbek Cyrillic is **out of scope**:
+  the normalizer transliterates it, but we do not claim support.
+- Weak spots found in error analysis: "send me the code" social engineering and official warnings that
+  quote scam vocabulary. 11 doubtful labels flagged during labeling were not re-checked before training.
+- The test split was inspected during development. A new holdout of real messages from different
+  sources is the most important next step, followed by more English and Uzbek Cyrillic data and a
+  second annotator.

@@ -6,7 +6,7 @@ handed over** (received by 7 Dec 2026). They are kept unchanged as evidence and 
 folders (`data/`, `preprocessing/`, `models/`, `experiments/`, `bot/`). These files are not
 edited here.
 
-Commits are made by the team leader (Matvey Makovetskiy). Authorship of each prototype is
+Commits are made by the team leader (Matvey Makovetskiy); the team coordinated and exchanged files through a Telegram group. Authorship of each prototype is
 listed below, and every member will explain their own part in the individual Q&A.
 
 | Folder | Author | Role | What it is |
@@ -52,7 +52,7 @@ and [deliverables review](malika_scam_detector_v1/docs/malika_deliverables.md) d
   `data/*.csv` and `results/**/test_predictions.csv`. They exist on the team's machines.
   The checkpoints, metrics, plots and the Word report (`results/report.docx`) are included.
 
-The Telegram bot (`bot/`) currently loads this ensemble. See the main README.
+Stage 1 only: the final bot loads the retrained v2 models from `models/` (see the main README).
 
 ## 2. `takhir_normalize_v2/`: preprocessing (Takhir)
 
@@ -93,7 +93,7 @@ Disclosure, as written in the v2 file itself:
 
 - rows 1–1,000 are the original collected messages (`source = unknown`, origin not invented);
 - **rows 1,001–3,000 are synthetic**, generated from templates modelled on the original rows
-  (generation 07.12.2026, with Claude); column `generator` names the template;
+  (generation 07.12.2026); column `generator` names the template;
 - `label`, `scam_type`, `language`, `template_id` etc. were assigned **automatically by rules
   (regular expressions)**, not by hand; 11 doubtful rows are flagged for manual review.
 
