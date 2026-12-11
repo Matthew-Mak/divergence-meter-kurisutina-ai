@@ -1,0 +1,7 @@
+experiment,variant,model,selected_c,validation_f1,accuracy,precision,recall,f1,false_positives,false_negatives
+preprocessing,raw text (no cleaning),word_tfidf_lr,1.0,0.9402,0.98,0.9777,0.9722,0.9749,4,5
+preprocessing,"v1 minimal (lowercase, <url>/<num>)",word_tfidf_lr,10.0,0.9091,0.9644,0.9457,0.9667,0.956,10,6
+preprocessing,v2 full normalize() (Takhir),word_tfidf_lr,10.0,0.9307,0.9689,0.9611,0.9611,0.9611,7,7
+preprocessing,raw text (no cleaning),char_tfidf_lr,1.0,0.928,0.9622,0.9822,0.9222,0.9513,3,14
+preprocessing,"v1 minimal (lowercase, <url>/<num>)",char_tfidf_lr,1.0,0.8934,0.9311,0.9257,0.9,0.9127,13,18
+preprocessing,v2 full normalize() (Takhir),char_tfidf_lr,10.0,0.9162,0.9644,0.9713,0.9389,0.9548,5,11
